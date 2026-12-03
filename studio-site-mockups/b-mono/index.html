@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Studio — Quiet tools for focused work (Example)</title>
+<meta name="description" content="Example Studio — placeholder website design mockup (Monochrome variant).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f3f1;--ink:#111111;--ink2:#4b4b4b;--ink3:#86868a;--hair:#cfcfcc;--ph:#e4e4e1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;text-align:left}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--ink)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;min-height:68px;padding-top:16px;padding-bottom:16px}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:24px}
+.top nav a{font-size:14px;text-decoration:none;color:var(--ink2);padding:4px 0}
+.top nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--ink)}
+section{padding:64px 0;border-bottom:1px solid var(--hair)}
+.hero{padding-top:48px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.grid>*{grid-column:1/-1;min-width:0}
+.num{font-size:13px;font-weight:500;color:var(--ink3);letter-spacing:.04em;display:block}
+h1{font-weight:600;letter-spacing:-.035em;line-height:1.02;font-size:clamp(40px,8vw,96px)}
+h2{font-weight:600;letter-spacing:-.02em;line-height:1.1;font-size:clamp(28px,4vw,44px)}
+h3{font-weight:600;font-size:20px;letter-spacing:-.01em;line-height:1.3}
+p{color:var(--ink2);max-width:60ch}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--ink);line-height:1.45;max-width:36ch}
+.mt-s{margin-top:16px}.mt-m{margin-top:32px}.mt-l{margin-top:48px}
+.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);border:1px solid var(--hair);padding:2px 6px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid var(--ink);text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);background:transparent}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.ph{background:repeating-linear-gradient(135deg,transparent 0 13px,rgba(0,0,0,.05) 13px 14px),var(--ph);border:1px solid var(--hair);aspect-ratio:4/3;display:flex;align-items:flex-end;padding:12px;font-size:12px;color:var(--ink3)}
+.card{border-top:1px solid var(--ink);padding-top:20px;display:flex;flex-direction:column;gap:14px}
+.card p{font-size:15px}
+.more{margin-top:auto;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.rows{list-style:none;border-top:1px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.rows .d{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.rows a{text-decoration:none;font-weight:500}
+.rows a:hover{text-decoration:underline;text-underline-offset:4px}
+.rows p{font-size:15px}
+.form{display:flex;flex-direction:column;gap:12px}
+.form label{font-size:14px;font-weight:500}
+.form input{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);padding:14px;min-height:48px;width:100%;border-radius:0}
+.form .btn{width:100%}
+.site-foot{padding:48px 0;font-size:14px;color:var(--ink2);border-bottom:0}
+.site-foot .grid{row-gap:28px}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.site-foot a{text-decoration:none}
+.site-foot .fine{font-size:12px;color:var(--ink3)}
+@media (min-width:800px){
+  .wrap{padding:0 40px}
+  section{padding:120px 0}
+  .hero{padding-top:96px}
+  .grid>*{grid-column:auto}
+  .s-3{grid-column:span 3}.s-4{grid-column:span 4}.s-5{grid-column:span 5}.s-6{grid-column:span 6}.s-7{grid-column:span 7}.s-8{grid-column:span 8}.s-9{grid-column:span 9}.s-12{grid-column:span 12}
+  .top nav a{font-size:15px}
+  .rows li{grid-template-columns:140px minmax(0,1fr);align-items:baseline}
+  .site-foot .grid{align-items:start}
+  .form{flex-direction:row;align-items:flex-end}
+  .form .field{flex:1;min-width:0}
+  .form .btn{width:auto;flex:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap grid">
+      <span class="num s-12">Independent software studio &middot; <span class="tag">Example / 示例</span></span>
+      <h1 class="s-9 mt-m">Quiet tools for focused work.</h1>
+      <div class="s-12 mt-l">
+        <p class="lead">Example Studio is a placeholder name for an independent studio that makes a small number of desktop tools for writing, planning and mapping.</p>
+        <p class="mt-s">Example / 示例 — this copy is illustrative only.</p>
+        <div class="btns">
+          <a class="btn solid" href="product.html">View products</a>
+          <a class="btn" href="about.html">About the studio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap grid">
+      <div class="s-4">
+        <span class="num">01 — Studio</span>
+        <h2 class="mt-s">A small team with a narrow focus.</h2>
+      </div>
+      <div class="s-7">
+        <p>We keep the catalogue short on purpose. Each product is built slowly, tested on real documents, and supported for years rather than released and forgotten.</p>
+        <p class="mt-s">Example / 示例 — placeholder description of studio practice.</p>
+        <ul class="rows mt-m">
+          <li><span class="d">01.1</span><div><h3>Fewer features, done properly.</h3><p>Example / 示例 — principle placeholder.</p></div></li>
+          <li><span class="d">01.2</span><div><h3>Local first.</h3><p>Example / 示例 — principle placeholder.</p></div></li>
+          <li><span class="d">01.3</span><div><h3>Published update schedule.</h3><p>Example / 示例 — principle placeholder.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap grid">
+      <div class="s-12">
+        <span class="num">02 — Products</span>
+        <h2 class="mt-s">Selected products</h2>
+        <p class="mt-s">Example / 示例 — all product names and descriptions are placeholders.</p>
+      </div>
+
+      <article class="s-4 card mt-l">
+        <div class="ph">Screenshot placeholder</div>
+        <span class="tag" style="align-self:flex-start">Example / 示例</span>
+        <h3>Product A</h3>
+        <p>A minimal utility for keeping small projects in order.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+
+      <article class="s-4 card mt-l">
+        <div class="ph">Screenshot placeholder</div>
+        <span class="tag" style="align-self:flex-start">Example / 示例</span>
+        <h3>Gridnote</h3>
+        <p>A structured notes tool for long-form planning.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+
+      <article class="s-4 card mt-l">
+        <div class="ph">Screenshot placeholder</div>
+        <span class="tag" style="align-self:flex-start">Example / 示例</span>
+        <h3>Fieldmap</h3>
+        <p>Lightweight map annotation for field surveys.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="updates">
+    <div class="wrap grid">
+      <div class="s-4">
+        <span class="num">03 — Updates</span>
+        <h2 class="mt-s">Latest updates</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span></p>
+      </div>
+      <ul class="rows s-8">
+        <li>
+          <span class="d">2026-11-18</span>
+          <div><a href="product.html">Gridnote 2.4.1 released</a><p>Example / 示例 — release note placeholder: bug fixes.</p></div>
+        </li>
+        <li>
+          <span class="d">2026-10-02</span>
+          <div><a href="product.html">Fieldmap 1.3 released</a><p>Example / 示例 — release note placeholder: export options.</p></div>
+        </li>
+        <li>
+          <span class="d">2026-08-21</span>
+          <div><a href="about.html">A note from the studio</a><p>Example / 示例 — announcement placeholder.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="newsletter">
+    <div class="wrap grid">
+      <div class="s-5">
+        <span class="num">04 — Newsletter</span>
+        <h2 class="mt-s">Occasional updates, no noise.</h2>
+        <p class="mt-s">Example / 示例 — front-end form only. Submissions are not sent anywhere.</p>
+      </div>
+      <form class="form s-7" action="#" method="post">
+        <div class="field">
+          <label for="nl-email">Email address</label>
+          <input id="nl-email" name="email" type="email" placeholder="example@example.com" autocomplete="email" required>
+        </div>
+        <button class="btn solid" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="s-4">
+      <a class="brand" href="index.html">Example Studio</a>
+      <p class="mt-s fine">Example / 示例 — placeholder studio.</p>
+    </div>
+    <nav class="s-4" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="s-4">
+      <a href="mailto:example@example.com">example@example.com</a>
+      <p class="mt-s fine">&copy; 2026 Example Studio. All names and content are placeholders.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

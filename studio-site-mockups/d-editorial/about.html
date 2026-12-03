@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &amp; Contact — Example Studio (Example / 示例)</title>
+<meta name="description" content="About Example Studio and contact details — placeholder page. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f3ef;--ink:#121212;--mute:#66665f;--rule:#c9c7bf;--accent:#ff5a00;--tint:#e9e7e0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.5 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1{font-size:clamp(40px,6.6vw,88px);line-height:.98;letter-spacing:-.03em;font-weight:700}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;font-weight:700}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+p{max-width:62ch}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);column-gap:24px}
+.grid>*{min-width:0}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.meta{font-size:11px;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.ex{color:var(--accent)}
+.topstrip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:2px solid var(--ink)}
+.brand{font-weight:700;font-size:18px;letter-spacing:-.01em;text-decoration:none}
+.nav{display:flex;gap:20px;font-size:14px}
+.nav a{text-decoration:none}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
+.hero{padding:40px 0 0}
+.hero .grid{row-gap:24px}
+.lead{font-size:18px;line-height:1.45}
+.sec{padding:48px 0;border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;gap:12px;align-items:baseline;margin-bottom:24px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.principles{grid-template-columns:minmax(0,1fr)}
+.principles>div{border-top:1px solid var(--rule);padding:16px 0;row-gap:8px}
+.principles>div:first-child{border-top:2px solid var(--ink)}
+.idx{font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.team{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+.team>div{border-top:1px solid var(--rule);padding-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ph{background:repeating-linear-gradient(45deg,#dedcd4 0 1px,transparent 1px 12px),var(--tint);border:1px solid var(--rule);aspect-ratio:1/1;display:flex;align-items:flex-end;padding:8px}
+.ph-label{background:var(--paper);padding:2px 6px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.contact{border-top:2px solid var(--ink)}
+.contact>div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.contact a{font-weight:500}
+.contact a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border:1px solid var(--ink);text-decoration:none;font-size:14px;font-weight:600;color:var(--ink);background:transparent}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.site-foot{padding:40px 0 24px;background:var(--ink);color:var(--paper)}
+.site-foot .meta{color:#a9a9a2}
+.site-foot a{text-decoration:none}
+.site-foot a:hover{color:var(--accent)}
+.foot-links{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.foot-bottom{margin-top:32px;padding-top:12px;border-top:1px solid #3a3a38;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (min-width:768px){
+  .wrap{padding:0 32px}
+  .grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .c-2{grid-column:span 2}.c-3{grid-column:span 3}.c-4{grid-column:span 4}.c-5{grid-column:span 5}
+  .c-6{grid-column:span 6}.c-7{grid-column:span 7}.c-8{grid-column:span 8}.c-9{grid-column:span 9}
+  .c-10{grid-column:span 10}.c-12{grid-column:span 12}
+  .sec{padding:72px 0}
+  .hero{padding:56px 0 0}
+  .principles{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+  .principles>div{border-top:1px solid var(--rule)}
+  .principles>div:first-child{border-top:2px solid var(--ink)}
+  .team{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px}
+  .team>div{grid-template-columns:minmax(0,1fr)}
+  .contact>div{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .contact>div>dt{grid-column:span 3}
+  .contact>div>dd{grid-column:span 9}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="topstrip meta">
+      <span>Example / 示例 — all content on this page is placeholder</span>
+      <span class="num">About · Contact</span>
+    </div>
+    <div class="bar">
+      <a class="brand" href="index.html">Example Studio</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div class="c-12 meta">About the studio <span class="ex">/ Example</span></div>
+      <h1 class="c-10">We build fewer tools, and document each one in full.</h1>
+      <p class="c-7 lead">Example Studio is a placeholder independent studio. This page describes a layout direction and does not represent a real company. 示例：占位文案。</p>
+    </div>
+  </section>
+
+  <!-- 01 PHILOSOPHY -->
+  <section class="sec" id="philosophy">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Philosophy</span></div>
+        <p class="meta">Working principles <span class="ex">/ Example</span></p>
+      </div>
+      <div class="c-9 grid principles" style="row-gap:0">
+        <div class="grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">P.01</span><h3>Stay on the grid</h3>
+          <p class="meta">Placeholder principle: consistent structure in every product and release note. 示例文字。</p>
+        </div>
+        <div class="grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">P.02</span><h3>Ship less, maintain longer</h3>
+          <p class="meta">Placeholder principle: a small catalogue that receives regular, dated updates. 示例文字。</p>
+        </div>
+        <div class="grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">P.03</span><h3>Make the numbers readable</h3>
+          <p class="meta">Placeholder principle: tabular data, visible versions, plain-language changelogs. 示例文字。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 TEAM -->
+  <section class="sec" id="team">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">Team</span></div>
+        <p class="meta">Placeholder profiles <span class="ex">/ Example</span></p>
+      </div>
+      <div class="c-9 grid team" style="row-gap:24px">
+        <div>
+          <div class="ph" role="img" aria-label="Portrait placeholder"><span class="ph-label">Photo</span></div>
+          <div><h3>Name Surname</h3><p class="meta">Role — Example / 示例</p></div>
+        </div>
+        <div>
+          <div class="ph" role="img" aria-label="Portrait placeholder"><span class="ph-label">Photo</span></div>
+          <div><h3>Name Surname</h3><p class="meta">Role — Example / 示例</p></div>
+        </div>
+        <div>
+          <div class="ph" role="img" aria-label="Portrait placeholder"><span class="ph-label">Photo</span></div>
+          <div><h3>Name Surname</h3><p class="meta">Role — Example / 示例</p></div>
+        </div>
+        <div>
+          <div class="ph" role="img" aria-label="Portrait placeholder"><span class="ph-label">Photo</span></div>
+          <div><h3>Name Surname</h3><p class="meta">Role — Example / 示例</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Contact</span></div>
+        <p class="meta">Placeholder details <span class="ex">/ Example</span></p>
+      </div>
+      <div class="c-9">
+        <dl class="contact">
+          <div><dt class="meta">General</dt><dd><a href="mailto:example@example.com">example@example.com</a></dd></div>
+          <div><dt class="meta">Support</dt><dd><a href="mailto:example@example.com">example@example.com</a> <span class="meta ex">placeholder</span></dd></div>
+          <div><dt class="meta">Press</dt><dd><a href="mailto:example@example.com">example@example.com</a> <span class="meta ex">placeholder</span></dd></div>
+          <div><dt class="meta">Address</dt><dd>Street address, City, Country <span class="meta ex">placeholder</span></dd></div>
+          <div><dt class="meta">Hours</dt><dd class="num">00:00 – 00:00 (UTC) <span class="meta ex">placeholder</span></dd></div>
+        </dl>
+        <div style="margin-top:24px" class="cta">
+          <a class="btn btn-primary" href="mailto:example@example.com">Email the studio →</a>
+          <a class="btn" href="product.html">View products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c-4">
+      <div class="brand">Example Studio</div>
+      <p class="meta" style="margin-top:8px">Placeholder studio · Example / 示例</p>
+    </div>
+    <nav class="c-4 foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="c-4 foot-links">
+      <a href="mailto:example@example.com">example@example.com</a>
+      <span class="meta">City, Country — placeholder</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-bottom meta">
+      <span>© Example Studio. Example / 示例</span>
+      <span class="num">v0.0 · layout mockup</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

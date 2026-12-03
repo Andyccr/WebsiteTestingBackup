@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Example Studio (Example)</title>
+<meta name="description" content="About Example Studio — placeholder design mockup (Monochrome variant).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f3f1;--ink:#111111;--ink2:#4b4b4b;--ink3:#86868a;--hair:#cfcfcc;--ph:#e4e4e1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;text-align:left}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--ink)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;min-height:68px;padding-top:16px;padding-bottom:16px}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:24px}
+.top nav a{font-size:14px;text-decoration:none;color:var(--ink2);padding:4px 0}
+.top nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--ink)}
+section{padding:64px 0;border-bottom:1px solid var(--hair)}
+.hero{padding-top:48px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.grid>*{grid-column:1/-1;min-width:0}
+.num{font-size:13px;font-weight:500;color:var(--ink3);letter-spacing:.04em;display:block}
+h1{font-weight:600;letter-spacing:-.035em;line-height:1.02;font-size:clamp(40px,8vw,96px)}
+h2{font-weight:600;letter-spacing:-.02em;line-height:1.1;font-size:clamp(28px,4vw,44px)}
+h3{font-weight:600;font-size:20px;letter-spacing:-.01em;line-height:1.3}
+p{color:var(--ink2);max-width:60ch}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--ink);line-height:1.45;max-width:36ch}
+.mt-s{margin-top:16px}.mt-m{margin-top:32px}.mt-l{margin-top:48px}
+.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);border:1px solid var(--hair);padding:2px 6px}
+.card{border-top:1px solid var(--ink);padding-top:20px;display:flex;flex-direction:column;gap:12px}
+.card p{font-size:15px}
+.ph{background:repeating-linear-gradient(135deg,transparent 0 13px,rgba(0,0,0,.05) 13px 14px),var(--ph);border:1px solid var(--hair);aspect-ratio:1/1;display:flex;align-items:flex-end;padding:12px;font-size:12px;color:var(--ink3)}
+.rows{list-style:none;border-top:1px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.rows .d{font-size:13px;color:var(--ink3)}
+.rows a{text-decoration:none;font-weight:500}
+.rows a:hover{text-decoration:underline;text-underline-offset:4px}
+.rows p{font-size:15px}
+.site-foot{padding:48px 0;font-size:14px;color:var(--ink2);border-bottom:0}
+.site-foot .grid{row-gap:28px;align-items:start}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.site-foot a{text-decoration:none}
+.site-foot .fine{font-size:12px;color:var(--ink3)}
+@media (min-width:800px){
+  .wrap{padding:0 40px}
+  section{padding:120px 0}
+  .hero{padding-top:96px}
+  .grid>*{grid-column:auto}
+  .s-3{grid-column:span 3}.s-4{grid-column:span 4}.s-5{grid-column:span 5}.s-6{grid-column:span 6}.s-7{grid-column:span 7}.s-8{grid-column:span 8}.s-9{grid-column:span 9}.s-12{grid-column:span 12}
+  .top nav a{font-size:15px}
+  .rows li{grid-template-columns:140px minmax(0,1fr);align-items:baseline}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap grid">
+      <span class="num s-12">About &middot; <span class="tag">Example / 示例</span></span>
+      <h1 class="s-9 mt-m">We build software that stays out of the way.</h1>
+      <div class="s-12 mt-l">
+        <p class="lead">Example Studio is a placeholder studio name. This page describes an imagined philosophy and contact setup for the design mockup.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="philosophy">
+    <div class="wrap grid">
+      <div class="s-4">
+        <span class="num">01 — Philosophy</span>
+        <h2 class="mt-s">How we work</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Placeholder copy.</p>
+      </div>
+      <article class="s-4 card mt-l"><h3>Restraint</h3><p>Example / 示例 — we prefer fewer, considered features over long menus.</p></article>
+      <article class="s-4 card mt-l"><h3>Craft</h3><p>Example / 示例 — details like type, spacing and keyboard behaviour get real attention.</p></article>
+      <article class="s-4 card mt-l"><h3>Longevity</h3><p>Example / 示例 — software should still open and work years later.</p></article>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap grid">
+      <div class="s-12">
+        <span class="num">02 — Team</span>
+        <h2 class="mt-s">The team</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Team members are placeholders, not real people.</p>
+      </div>
+      <article class="s-3 card mt-l">
+        <div class="ph">Portrait placeholder</div>
+        <h3>Team Member A</h3>
+        <p>Role — Example / 示例</p>
+      </article>
+      <article class="s-3 card mt-l">
+        <div class="ph">Portrait placeholder</div>
+        <h3>Team Member B</h3>
+        <p>Role — Example / 示例</p>
+      </article>
+      <article class="s-3 card mt-l">
+        <div class="ph">Portrait placeholder</div>
+        <h3>Team Member C</h3>
+        <p>Role — Example / 示例</p>
+      </article>
+      <article class="s-3 card mt-l">
+        <div class="ph">Portrait placeholder</div>
+        <h3>Team Member D</h3>
+        <p>Role — Example / 示例</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap grid">
+      <div class="s-5">
+        <span class="num">03 — Contact</span>
+        <h2 class="mt-s">Get in touch</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Contact details are placeholders.</p>
+      </div>
+      <ul class="rows s-7">
+        <li>
+          <span class="d">General</span>
+          <div><a href="mailto:example@example.com">example@example.com</a><p>Example / 示例 — general enquiries.</p></div>
+        </li>
+        <li>
+          <span class="d">Support</span>
+          <div><a href="mailto:example@example.com">example@example.com</a><p>Example / 示例 — product support.</p></div>
+        </li>
+        <li>
+          <span class="d">Press</span>
+          <div><a href="mailto:example@example.com">example@example.com</a><p>Example / 示例 — press placeholder.</p></div>
+        </li>
+        <li>
+          <span class="d">Address</span>
+          <div><p>123 Example Street, Example City (placeholder)</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="s-4">
+      <a class="brand" href="index.html">Example Studio</a>
+      <p class="mt-s fine">Example / 示例 — placeholder studio.</p>
+    </div>
+    <nav class="s-4" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="s-4">
+      <a href="mailto:example@example.com">example@example.com</a>
+      <p class="mt-s fine">&copy; 2026 Example Studio. All names and content are placeholders.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

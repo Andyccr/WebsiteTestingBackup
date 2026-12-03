@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gridnote — Example Studio (Example / 示例)</title>
+<meta name="description" content="Gridnote, a placeholder product page. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--red:#e30613;--mute:#555;--line:#000;--pad:20px;--gap:20px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+p{margin:0 0 1em}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+.grid>*{min-width:0}
+.ex{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.red{color:var(--red)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 28px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.crumbs{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 28px}
+.crumbs a{text-decoration:none}
+.crumbs a:hover{color:var(--red)}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.4;max-width:34em}
+.sec{margin-top:88px;border-top:4px solid var(--line);padding-top:20px}
+.sec-head{align-items:end;margin-bottom:40px}
+.num{font-size:14px;font-weight:800;color:var(--red);letter-spacing:.04em;margin:0}
+.sec-title{font-size:clamp(34px,5vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.shot{position:relative;display:flex;align-items:flex-end;padding:12px;aspect-ratio:4/3;background-color:#efefef;background-image:linear-gradient(45deg,#dedede 25%,transparent 25%,transparent 75%,#dedede 75%),linear-gradient(45deg,#dedede 25%,transparent 25%,transparent 75%,#dedede 75%);background-size:28px 28px;background-position:0 0,14px 14px}
+.shot span{background:#fff;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px}
+.shot--wide{aspect-ratio:16/10}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:12px 20px;border:2px solid var(--line);background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background-color .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn--red{background:var(--red);border-color:var(--red)}
+.btn--red:hover{background:#fff;color:var(--red)}
+.btn--outline{background:#fff;color:var(--ink)}
+.btn--outline:hover{background:var(--ink);color:#fff}
+.buy{display:grid;gap:14px;align-content:start;border-top:4px solid var(--line);padding-top:20px}
+.buy-note{font-size:13px;color:var(--mute);margin:0}
+.buy-links{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0;padding:0;list-style:none;border-top:2px solid var(--line);padding-top:16px}
+.meta dt{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.meta dd{margin:2px 0 0;font-weight:700;font-size:16px}
+.feat li{border-top:2px solid var(--line);padding:18px 0 28px}
+.feat h3{font-size:24px;letter-spacing:-.02em;margin-bottom:10px}
+.feat p{margin:0;color:var(--mute)}
+.feat .idx{display:block;font-size:13px;font-weight:800;color:var(--red);margin-bottom:12px}
+.ver{border-top:2px solid var(--line);padding-top:16px}
+.ver-big{font-size:clamp(56px,8vw,112px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.log>li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:20px 0;border-bottom:2px solid var(--line)}
+.log>li:first-child{border-top:2px solid var(--line)}
+.log time{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.log h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.log p{margin:0;color:var(--mute)}
+.log ul{list-style:disc;padding-left:20px;margin-top:6px;color:var(--mute)}
+table.spec{width:100%;border-collapse:collapse;font-size:15px}
+.spec th,.spec td{text-align:left;vertical-align:top;padding:16px 0;border-bottom:2px solid var(--line)}
+.spec th{width:34%;font-weight:700;padding-right:16px}
+.spec td{color:#222}
+.site-header{border-bottom:4px solid var(--line)}
+.topbar{display:flex;flex-direction:column;gap:14px;padding-block:18px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em;text-decoration:none}
+.brand::before{content:"";width:14px;height:14px;background:var(--red)}
+.nav ul{display:flex;gap:24px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--red)}
+.nav a[aria-current="page"]{border-bottom-color:var(--red);font-weight:700}
+.site-footer{background:var(--ink);color:#fff;margin-top:112px;padding:56px 0 32px}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{color:var(--red)}
+.foot-title{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:0 0 16px}
+.foot-list li+li{margin-top:8px}
+.foot-legal{display:flex;flex-direction:column;gap:8px;margin-top:48px;padding-top:20px;border-top:1px solid #444;font-size:13px;color:#bdbdbd}
+.hero{padding-top:56px}
+.hero h1{font-size:clamp(56px,12vw,168px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.hero .lead{margin-top:28px}
+.hero-bar{height:16px;background:var(--red);margin-top:48px}
+@media (min-width:900px){
+:root{--pad:40px;--gap:24px}
+.topbar{flex-direction:row;justify-content:space-between;align-items:center;padding-block:22px}
+.nav ul{gap:36px}
+.grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.c-1-2{grid-column:1/span 2}
+.c-1-3{grid-column:1/span 3}
+.c-1-4{grid-column:1/span 4}
+.c-1-5{grid-column:1/span 5}
+.c-1-6{grid-column:1/span 6}
+.c-1-7{grid-column:1/span 7}
+.c-1-12{grid-column:1/-1}
+.c-4-12{grid-column:4/span 9}
+.c-5-8{grid-column:5/span 4}
+.c-5-12{grid-column:5/span 8}
+.c-6-12{grid-column:6/span 7}
+.c-7-12{grid-column:7/span 6}
+.c-8-12{grid-column:8/span 5}
+.c-9-12{grid-column:9/span 4}
+.sec-head{grid-template-columns:repeat(12,minmax(0,1fr));align-items:end}
+.hero{padding-top:88px}
+.hero-bar{margin-top:72px}
+.feat{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.spec th{width:24%}
+.foot-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+.foot-legal{flex-direction:row;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html" aria-current="page">Products</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="wrap hero" aria-labelledby="prod-title">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="product.html">Products</a> / Gridnote <span class="ex">Example / 示例</span></p>
+    <p class="kicker"><span>Product · Notes</span><span class="ex">Example / 示例</span></p>
+    <div class="grid">
+      <h1 id="prod-title" class="c-1-12">Gridnote</h1>
+      <p class="lead c-1-7">A placeholder note-taking tool built on a strict column grid. Replace with the real product description. <span class="ex">Example / 示例</span></p>
+    </div>
+    <div class="hero-bar" aria-hidden="true"></div>
+  </section>
+
+  <!-- SCREENSHOT + BUY -->
+  <section class="wrap sec" aria-label="Screenshot and purchase">
+    <div class="grid">
+      <div class="shot shot--wide c-1-12" role="img" aria-label="Main screenshot placeholder"><span>Main screenshot / 截图占位 · 16:10</span></div>
+    </div>
+    <div class="grid" style="margin-top:40px">
+      <div class="c-1-5">
+        <dl class="meta" style="margin:0">
+          <div><dt>Version</dt><dd>v1.2.0 <span class="ex">Example</span></dd></div>
+          <div><dt>Released</dt><dd>2026.11.01 <span class="ex">Example</span></dd></div>
+          <div><dt>Platforms</dt><dd>Win · macOS · Linux <span class="ex">Example</span></dd></div>
+        </dl>
+      </div>
+      <div class="buy c-6-12">
+        <p class="buy-note">Purchase links are external placeholders. Example / 示例</p>
+        <div class="buy-links">
+          <a class="btn btn--red" href="https://itch.io/" target="_blank" rel="noopener noreferrer">Buy on itch.io <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer">Buy on Steam <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--outline" href="https://gumroad.com/" target="_blank" rel="noopener noreferrer">Buy on Gumroad <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 FEATURES -->
+  <section class="wrap sec" id="features" aria-labelledby="feat-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">01 — Features</p>
+      <h2 id="feat-title" class="sec-title c-4-12">What it does <span class="ex">Example / 示例</span></h2>
+    </div>
+    <ul class="feat grid" style="gap:0 24px">
+      <li><span class="idx">01.1</span><h3>Snap to grid</h3><p>Placeholder feature description: notes align to a configurable column grid. Example / 示例</p></li>
+      <li><span class="idx">01.2</span><h3>Keyboard first</h3><p>Placeholder feature description: every action has a documented shortcut. Example / 示例</p></li>
+      <li><span class="idx">01.3</span><h3>Plain-text files</h3><p>Placeholder feature description: notes are stored as readable text files. Example / 示例</p></li>
+      <li><span class="idx">01.4</span><h3>Export</h3><p>Placeholder feature description: export to PDF, Markdown or HTML. Example / 示例</p></li>
+    </ul>
+    <div class="grid" style="margin-top:40px">
+      <div class="shot c-1-4" role="img" aria-label="Gallery placeholder 1"><span>Gallery 1 / 截图占位</span></div>
+      <div class="shot c-5-8" role="img" aria-label="Gallery placeholder 2"><span>Gallery 2 / 截图占位</span></div>
+      <div class="shot c-9-12" role="img" aria-label="Gallery placeholder 3"><span>Gallery 3 / 截图占位</span></div>
+    </div>
+  </section>
+
+  <!-- 02 VERSION & CHANGELOG -->
+  <section class="wrap sec" id="changelog" aria-labelledby="log-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">02 — Version</p>
+      <h2 id="log-title" class="sec-title c-4-12">Changelog <span class="ex">Example / 示例</span></h2>
+    </div>
+    <div class="grid">
+      <div class="ver c-1-4">
+        <p class="ex" style="margin-bottom:12px">Current version</p>
+        <p class="ver-big">1.2.0</p>
+        <p style="margin-top:16px;color:var(--mute)">Placeholder version number. <span class="ex">Example / 示例</span></p>
+      </div>
+      <ol class="log c-5-12">
+        <li>
+          <time datetime="2026-11-01">2026.11.01 · v1.2.0 <span class="ex">Example</span></time>
+          <h3>Export options and shortcuts</h3>
+          <p>Placeholder changelog entry.</p>
+          <ul><li>Added Markdown and HTML export</li><li>Added keyboard shortcut overlay</li><li>Fixed grid snapping on resize</li></ul>
+        </li>
+        <li>
+          <time datetime="2026-08-15">2026.08.15 · v1.1.0 <span class="ex">Example</span></time>
+          <h3>Grid presets</h3>
+          <p>Placeholder changelog entry.</p>
+          <ul><li>Added 4, 8 and 12 column presets</li><li>Minor visual fixes</li></ul>
+        </li>
+        <li>
+          <time datetime="2026-05-02">2026.05.02 · v1.0.0 <span class="ex">Example</span></time>
+          <h3>First release</h3>
+          <p>Placeholder changelog entry.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 03 SYSTEM REQUIREMENTS -->
+  <section class="wrap sec" id="requirements" aria-labelledby="req-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">03 — Requirements</p>
+      <h2 id="req-title" class="sec-title c-4-12">System requirements <span class="ex">Example / 示例</span></h2>
+    </div>
+    <div class="grid">
+      <div class="c-1-12">
+        <table class="spec">
+          <tbody>
+            <tr><th scope="row">OS</th><td>Windows 10 or later · macOS 12 or later · Ubuntu 22.04 or later <span class="ex">Example</span></td></tr>
+            <tr><th scope="row">Processor</th><td>Dual-core 2 GHz <span class="ex">Example</span></td></tr>
+            <tr><th scope="row">Memory</th><td>4 GB RAM <span class="ex">Example</span></td></tr>
+            <tr><th scope="row">Storage</th><td>200 MB free space <span class="ex">Example</span></td></tr>
+            <tr><th scope="row">Display</th><td>1280 × 720 minimum <span class="ex">Example</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid foot-grid">
+      <div class="c-1-4">
+        <p class="foot-title">Example Studio</p>
+        <p style="color:#bdbdbd">Independent software studio. <span class="ex" style="color:#bdbdbd">Example / 示例</span></p>
+      </div>
+      <nav class="c-5-8" aria-label="Footer">
+        <ul class="foot-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="c-9-12">
+        <ul class="foot-list">
+          <li><a href="mailto:example@example.com">example@example.com</a></li>
+          <li><a href="#">Social (placeholder)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Example Studio. All content is placeholder.</span>
+      <span>Example / 示例</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

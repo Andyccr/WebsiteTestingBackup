@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Studio — Home (Example / 示例)</title>
+<meta name="description" content="Example Studio is a placeholder independent software studio. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0047ff;--yellow:#ffd400;--ink:#0a0a0a;--paper:#ffffff;--grey:#d4d4d4}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 20px}
+@media(min-width:1024px){.wrap{padding:0 48px}}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;min-width:0}
+@media(min-width:900px){.grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 32px}
+ .a-1-4{grid-column:1/5}.a-5-8{grid-column:5/9}.a-9-12{grid-column:9/13}
+ .a-1-6{grid-column:1/7}.a-7-12{grid-column:7/13}
+ .a-1-7{grid-column:1/8}.a-8-12{grid-column:8/13}
+ .a-1-8{grid-column:1/9}.a-9-12{grid-column:9/13}
+ .a-1-5{grid-column:1/6}.a-6-12{grid-column:6/13}
+ .a-5-12{grid-column:5/13}.a-6-8{grid-column:6/9}
+ .a-1-12{grid-column:1/13}
+}
+.bg-blue{background:var(--blue);color:#fff}
+.bg-yellow{background:var(--yellow);color:var(--ink)}
+.bg-ink{background:var(--ink);color:#fff}
+.section{padding:clamp(56px,8vw,120px) 0}
+.num{font-size:15px;font-weight:800;letter-spacing:.02em;margin-bottom:18px;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:.95;overflow-wrap:anywhere}
+h1{font-size:clamp(56px,14vw,208px);font-weight:900;letter-spacing:-.055em;line-height:.88}
+h2{font-size:clamp(36px,5.2vw,76px);overflow-wrap:normal;word-break:keep-all}
+h3{font-size:clamp(24px,3vw,34px);letter-spacing:-.02em;line-height:1.05}
+p{max-width:38em}
+.lead{font-size:clamp(20px,2.2vw,28px);line-height:1.3;letter-spacing:-.01em;font-weight:500}
+.small{font-size:14px;line-height:1.45}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border:1.5px solid currentColor;padding:2px 8px;vertical-align:middle;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:14px 22px;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 currentColor}
+.btn-yellow{background:var(--yellow);color:var(--ink);border-color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn-outline{background:transparent;color:inherit;border-color:currentColor}
+
+/* header */
+.site-header{background:var(--ink);color:#fff}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding-top:18px;padding-bottom:18px}
+.brand{font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.02em;display:inline-flex;align-items:center}
+.brand-mark{display:inline-block;width:14px;height:14px;background:var(--yellow);margin-right:10px}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap;list-style:none}
+.nav-links a{display:block;padding:8px 12px;text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:hover{background:var(--blue)}
+.nav-links a[aria-current="page"]{background:var(--yellow);color:var(--ink)}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;padding:clamp(56px,9vw,128px) 0 clamp(48px,7vw,96px);overflow:hidden}
+.hero .eyebrow{font-size:15px;font-weight:700;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-art{position:relative;min-height:180px}
+.hero-art .circle{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:var(--yellow);right:0;top:0}
+.hero-art .sq{position:absolute;width:34%;aspect-ratio:1;background:var(--ink);left:0;bottom:0}
+
+/* studio */
+.big{font-size:clamp(24px,3vw,40px);line-height:1.2;letter-spacing:-.02em;font-weight:700}
+.studio-points{display:grid;gap:0;margin-top:40px;border-top:3px solid var(--ink)}
+.studio-points li{list-style:none;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:2px solid var(--ink)}
+.studio-points b{font-weight:800}
+
+/* products */
+.products{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.card{display:flex;flex-direction:column;gap:18px;padding:24px;min-width:0;min-height:100%}
+.card-blue{background:var(--blue);color:#fff}
+.card-yellow{background:var(--yellow);color:var(--ink)}
+.card-ink{background:var(--ink);color:#fff}
+.card .art{width:100%;aspect-ratio:4/3;background:#000}
+.card .art svg{width:100%;height:100%}
+.card .meta{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.card p{font-size:16px}
+.card .more{margin-top:auto;font-weight:800;text-decoration:none;border-bottom:3px solid currentColor;align-self:flex-start;padding-bottom:2px}
+.card .more:hover{opacity:.8}
+
+/* updates */
+.updates{list-style:none;border-top:3px solid var(--ink)}
+.updates li{display:grid;gap:6px;padding:22px 0;border-bottom:2px solid var(--ink);min-width:0}
+.updates time{font-weight:700;font-variant-numeric:tabular-nums}
+.updates .ver{font-weight:700}
+.updates a{font-weight:800}
+@media(min-width:900px){.updates li{grid-template-columns:200px 180px minmax(0,1fr) auto;align-items:baseline;gap:24px}}
+
+/* newsletter */
+.news-form{display:grid;gap:12px;max-width:640px;margin-top:32px}
+.news-form label{display:block;font-weight:700;margin-bottom:4px}
+.news-form input{width:100%;min-width:0;font:inherit;font-size:17px;padding:16px;border:3px solid #fff;background:#fff;color:var(--ink);border-radius:0}
+.news-form .row{display:grid;gap:12px}
+.news-form .note{font-size:14px;opacity:.85}
+@media(min-width:600px){.news-form .row{grid-template-columns:minmax(0,1fr) auto}}
+
+/* footer */
+.site-footer{background:var(--blue);color:#fff;padding:64px 0 32px}
+.foot-grid{row-gap:32px}
+.foot-grid h3{font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px;line-height:1.2}
+.foot-grid ul{list-style:none;display:grid;gap:8px}
+.foot-grid a{text-decoration:none;font-weight:600}
+.foot-grid a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot-bottom{margin-top:56px;padding-top:20px;border-top:2px solid #fff;font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot-big{font-size:clamp(48px,12vw,180px);font-weight:900;letter-spacing:-.06em;line-height:.85;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Example Studio</a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap grid">
+    <div class="a-1-12">
+      <p class="eyebrow">Independent software studio <span class="tag">Example / 示例</span></p>
+      <h1 id="hero-title">Tools for makers &amp; players.</h1>
+    </div>
+    <div class="a-1-7">
+      <p class="lead">Example Studio is a placeholder independent studio making creative and game-oriented software. All copy on this mockup is sample text. <span class="small">/ 示例：占位文案</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-yellow" href="#products">View products <span aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="about.html" style="color:#fff">About the studio</a>
+      </div>
+    </div>
+    <div class="hero-art a-9-12" aria-hidden="true">
+      <span class="circle"></span>
+      <span class="sq"></span>
+    </div>
+  </div>
+</section>
+
+<!-- 01 STUDIO -->
+<section class="bg-yellow section" id="studio" aria-labelledby="studio-title">
+  <div class="wrap grid">
+    <div class="a-1-4">
+      <p class="num">01</p>
+      <h2 id="studio-title">Studio</h2>
+      <p class="small" style="margin-top:14px">Example / 示例</p>
+    </div>
+    <div class="a-5-12">
+      <p class="big">Example Studio designs small, focused software for creative work and games. We keep teams small, release in short cycles, and write our changes down plainly.</p>
+      <p style="margin-top:16px">This paragraph is placeholder copy. Example / 示例：描述工作室的定位与工作方式。</p>
+      <ul class="studio-points">
+        <li><b>A.</b><span>Placeholder principle one — small, focused tools.</span></li>
+        <li><b>B.</b><span>Placeholder principle two — frequent, documented releases.</span></li>
+        <li><b>C.</b><span>Placeholder principle three — built with playful, direct UI.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 02 PRODUCTS -->
+<section class="section" id="products" aria-labelledby="products-title">
+  <div class="wrap">
+    <div class="grid" style="margin-bottom:56px">
+      <div class="a-1-4">
+        <p class="num">02</p>
+        <h2 id="products-title">Products</h2>
+      </div>
+      <div class="a-5-12" style="align-self:end">
+        <p>Three example products shown as placeholders. Names, descriptions and artwork are not real. <span class="tag">Example / 示例</span></p>
+      </div>
+    </div>
+
+    <div class="products">
+      <article class="card card-blue">
+        <div class="art">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Artwork placeholder">
+            <rect width="400" height="300" fill="#0a0a0a"/>
+            <circle cx="280" cy="110" r="70" fill="#ffd400"/>
+            <rect x="60" y="170" width="160" height="80" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="meta"><h3>Product A</h3><span class="tag">Example / 示例</span></div>
+        <p>A placeholder desktop tool for sketching level layouts and rough ideas.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+
+      <article class="card card-yellow">
+        <div class="art">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Artwork placeholder">
+            <rect width="400" height="300" fill="#0047ff"/>
+            <rect x="40" y="40" width="120" height="220" fill="#0a0a0a"/>
+            <circle cx="260" cy="150" r="80" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="meta"><h3>Gridnote</h3><span class="tag">Example / 示例</span></div>
+        <p>A placeholder note-taking app built around grid-based boards.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+
+      <article class="card card-ink">
+        <div class="art">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Artwork placeholder">
+            <rect width="400" height="300" fill="#ffd400"/>
+            <polygon points="40,260 200,30 360,260" fill="#0a0a0a"/>
+            <rect x="260" y="200" width="90" height="60" fill="#0047ff"/>
+          </svg>
+        </div>
+        <div class="meta"><h3>Fieldmap</h3><span class="tag">Example / 示例</span></div>
+        <p>A placeholder map editor for field-based games and exploration prototypes.</p>
+        <a class="more" href="product.html">Details &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 03 UPDATES -->
+<section class="section" style="padding-top:0" id="updates" aria-labelledby="updates-title">
+  <div class="wrap">
+    <div class="grid" style="margin-bottom:48px">
+      <div class="a-1-4">
+        <p class="num">03</p>
+        <h2 id="updates-title">Updates</h2>
+      </div>
+      <div class="a-5-12" style="align-self:end">
+        <p>Placeholder changelog entries. Dates and versions are examples. <span class="tag">Example / 示例</span></p>
+      </div>
+    </div>
+
+    <ul class="updates">
+      <li>
+        <time datetime="2026-11-18">2026-11-18</time>
+        <span class="ver">Product A v1.4.2</span>
+        <span>Example: bug fixes and export performance notes.</span>
+        <a href="product.html">Changelog &rarr;</a>
+      </li>
+      <li>
+        <time datetime="2026-10-02">2026-10-02</time>
+        <span class="ver">Gridnote v2.0.0</span>
+        <span>Example: new board templates and keyboard shortcuts.</span>
+        <a href="product.html">Changelog &rarr;</a>
+      </li>
+      <li>
+        <time datetime="2026-09-14">2026-09-14</time>
+        <span class="ver">Fieldmap v0.9.0 beta</span>
+        <span>Example: first public beta for testing.</span>
+        <a href="product.html">Changelog &rarr;</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 04 NEWSLETTER -->
+<section class="bg-ink section" id="newsletter" aria-labelledby="news-title">
+  <div class="wrap grid">
+    <div class="a-1-5">
+      <p class="num">04</p>
+      <h2 id="news-title">Newsletter</h2>
+      <p class="small" style="margin-top:14px"><span class="tag">Example / 示例</span></p>
+    </div>
+    <div class="a-6-12">
+      <p class="lead">Occasional placeholder updates about releases. No real mailing list exists yet.</p>
+      <form class="news-form" action="#" method="post">
+        <div>
+          <label for="news-email">Email address</label>
+        </div>
+        <div class="row">
+          <input id="news-email" name="email" type="email" placeholder="example@example.com" autocomplete="email" required>
+          <button class="btn btn-yellow" type="submit">Subscribe</button>
+        </div>
+        <p class="note">Front-end mockup only. Nothing is sent. / 示例：仅前端，不提交数据。</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid foot-grid">
+      <div class="a-1-5">
+        <p class="foot-big" aria-hidden="true">Example<br>Studio</p>
+      </div>
+      <div class="a-6-8">
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="a-9-12">
+        <h3>Contact <span class="tag">Example / 示例</span></h3>
+        <ul>
+          <li><a href="mailto:example@example.com">example@example.com</a></li>
+          <li><a href="about.html#contact">Contact details</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; Example Studio. All names and content are placeholders.</span>
+      <span>Example / 示例</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

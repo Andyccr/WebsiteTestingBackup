@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Site Mockups — Five Directions / 五种方向</title>
+<meta name="description" content="Side-by-side comparison of five Swiss-style homepage mockups for an independent software studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mute:#666;--faint:#8a8a8a;--line:#d9d9d9;--soft:#f4f4f2;--max:1360px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,p{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+@media (min-width:768px){.wrap{padding:0 40px}}
+
+.site-head{border-bottom:1px solid var(--ink)}
+.topline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.title-row{display:grid;gap:24px;padding:44px 0 48px}
+h1{font-size:clamp(38px,6.4vw,76px);font-weight:700;letter-spacing:-.045em;line-height:.96}
+h1 span{display:block;color:var(--faint)}
+.intro{max-width:48ch;color:var(--mute);font-size:16px;line-height:1.55;align-self:end}
+.intro b{color:var(--ink);font-weight:600}
+@media (min-width:900px){
+  .title-row{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;padding:64px 0 56px}
+}
+
+.overview{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--line);font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.overview span:last-child{color:var(--faint)}
+
+.variants{display:grid;grid-template-columns:minmax(0,1fr);gap:32px 24px;padding:40px 0 64px}
+@media (min-width:560px){.variants{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:900px){.variants{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1240px){.variants{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}}
+
+.card{display:flex;flex-direction:column;gap:16px;min-width:0;border-top:4px solid var(--accent,#111);padding-top:14px}
+.card-head{display:grid;gap:6px}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.idx{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--faint);font-variant-numeric:tabular-nums}
+.name{font-size:19px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.cn{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.tagline{color:var(--mute);font-size:13.5px;line-height:1.45;min-height:3em}
+.swatches{display:flex;gap:4px;margin-top:2px}
+.swatches i{width:14px;height:14px;border:1px solid rgba(0,0,0,.14);background:var(--c)}
+
+.media{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:8px}
+.shot{position:relative;display:block;overflow:hidden;height:172px;background:var(--soft);border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.shot--phone{background:#fff}
+.shot--phone img{object-position:top center}
+.media a{display:block;outline-offset:3px}
+.media a:hover .shot{border-color:var(--ink)}
+.media a:focus-visible{outline:3px solid var(--accent,#111);outline-offset:2px}
+
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-top:auto}
+.links a{padding:9px 4px;text-align:center;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);transition:background-color .15s,color .15s}
+.links a+a{border-left:1px solid var(--line)}
+.links a:hover{background:var(--ink);color:#fff}
+.links a:focus-visible{outline:3px solid var(--accent,#111);outline-offset:-3px}
+
+.site-foot{border-top:1px solid var(--ink);padding:24px 0 40px}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.foot-row span:last-child{color:var(--faint)}
+.note{margin-top:12px;color:var(--faint);font-size:12px;max-width:80ch}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="topline">
+      <span>Independent Software Studio</span>
+      <span>Design Comparison · 设计对比</span>
+    </div>
+    <div class="title-row">
+      <h1>Five directions.<span>One studio.</span></h1>
+      <p class="intro">五种瑞士风格首页方案并排对照。Each card shows the desktop and mobile homepage, its palette and a one-line positioning. <b>Open any variant</b> to review Home, Product and About. 页面本身为中性对比框架，不参与方案评分。</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="overview">
+    <span>5 Variants · 5 种方案</span>
+    <span>A Classic · B Mono · C Block · D Editorial · E Dark</span>
+  </div>
+
+  <section class="variants" aria-label="Design variants">
+
+    <!-- A CLASSIC -->
+    <article class="card" style="--accent:#e30613">
+      <header class="card-head">
+        <div class="card-top"><span class="idx">01 / A</span><span class="cn">经典</span></div>
+        <h2 class="name">Classic</h2>
+        <p class="tagline">Hard black type, red rules and an unmissable editorial hierarchy. 黑白红、强对比。</p>
+        <div class="swatches" aria-label="Palette: black, white, red"><i style="--c:#000"></i><i style="--c:#fff"></i><i style="--c:#e30613"></i></div>
+      </header>
+      <div class="media">
+        <a href="a-classic/index.html" aria-label="Open Classic desktop homepage"><span class="shot"><img src="screenshots/a-classic-index-desktop.png" alt="Classic variant desktop homepage" loading="lazy"></span></a>
+        <a href="a-classic/index.html" aria-label="Open Classic mobile homepage"><span class="shot shot--phone"><img src="screenshots/a-classic-index-mobile.png" alt="Classic variant mobile homepage" loading="lazy"></span></a>
+      </div>
+      <nav class="links" aria-label="Classic pages">
+        <a href="a-classic/index.html">Home</a>
+        <a href="a-classic/product.html">Product</a>
+        <a href="a-classic/about.html">About</a>
+      </nav>
+    </article>
+
+    <!-- B MONO -->
+    <article class="card" style="--accent:#111">
+      <header class="card-head">
+        <div class="card-top"><span class="idx">02 / B</span><span class="cn">单色</span></div>
+        <h2 class="name">Mono</h2>
+        <p class="tagline">Warm-grey paper, hairline rules and quiet restraint. 单色极简、留白。</p>
+        <div class="swatches" aria-label="Palette: warm grey, ink, light grey"><i style="--c:#f3f3f1"></i><i style="--c:#111"></i><i style="--c:#cfcfcc"></i></div>
+      </header>
+      <div class="media">
+        <a href="b-mono/index.html" aria-label="Open Mono desktop homepage"><span class="shot"><img src="screenshots/b-mono-index-desktop.png" alt="Mono variant desktop homepage" loading="lazy"></span></a>
+        <a href="b-mono/index.html" aria-label="Open Mono mobile homepage"><span class="shot shot--phone"><img src="screenshots/b-mono-index-mobile.png" alt="Mono variant mobile homepage" loading="lazy"></span></a>
+      </div>
+      <nav class="links" aria-label="Mono pages">
+        <a href="b-mono/index.html">Home</a>
+        <a href="b-mono/product.html">Product</a>
+        <a href="b-mono/about.html">About</a>
+      </nav>
+    </article>
+
+    <!-- C BLOCK -->
+    <article class="card" style="--accent:#0047ff">
+      <header class="card-head">
+        <div class="card-top"><span class="idx">03 / C</span><span class="cn">色块</span></div>
+        <h2 class="name">Block</h2>
+        <p class="tagline">Full-bleed blue and yellow fields with oversized type. 大色块、强个性。</p>
+        <div class="swatches" aria-label="Palette: blue, yellow, black"><i style="--c:#0047ff"></i><i style="--c:#ffd400"></i><i style="--c:#0a0a0a"></i></div>
+      </header>
+      <div class="media">
+        <a href="c-block/index.html" aria-label="Open Block desktop homepage"><span class="shot"><img src="screenshots/c-block-index-desktop.png" alt="Block variant desktop homepage" loading="lazy"></span></a>
+        <a href="c-block/index.html" aria-label="Open Block mobile homepage"><span class="shot shot--phone"><img src="screenshots/c-block-index-mobile.png" alt="Block variant mobile homepage" loading="lazy"></span></a>
+      </div>
+      <nav class="links" aria-label="Block pages">
+        <a href="c-block/index.html">Home</a>
+        <a href="c-block/product.html">Product</a>
+        <a href="c-block/about.html">About</a>
+      </nav>
+    </article>
+
+    <!-- D EDITORIAL -->
+    <article class="card" style="--accent:#ff5a00">
+      <header class="card-head">
+        <div class="card-top"><span class="idx">04 / D</span><span class="cn">编辑式</span></div>
+        <h2 class="name">Editorial</h2>
+        <p class="tagline">Data-dense tables, tabular figures and orange index marks. 编辑式、高密度。</p>
+        <div class="swatches" aria-label="Palette: paper, ink, orange"><i style="--c:#f4f3ef"></i><i style="--c:#121212"></i><i style="--c:#ff5a00"></i></div>
+      </header>
+      <div class="media">
+        <a href="d-editorial/index.html" aria-label="Open Editorial desktop homepage"><span class="shot"><img src="screenshots/d-editorial-index-desktop.png" alt="Editorial variant desktop homepage" loading="lazy"></span></a>
+        <a href="d-editorial/index.html" aria-label="Open Editorial mobile homepage"><span class="shot shot--phone"><img src="screenshots/d-editorial-index-mobile.png" alt="Editorial variant mobile homepage" loading="lazy"></span></a>
+      </div>
+      <nav class="links" aria-label="Editorial pages">
+        <a href="d-editorial/index.html">Home</a>
+        <a href="d-editorial/product.html">Product</a>
+        <a href="d-editorial/about.html">About</a>
+      </nav>
+    </article>
+
+    <!-- E DARK -->
+    <article class="card" style="--accent:#c6ff00">
+      <header class="card-head">
+        <div class="card-top"><span class="idx">05 / E</span><span class="cn">深色</span></div>
+        <h2 class="name">Dark</h2>
+        <p class="tagline">Near-black canvas, lime accent, mono labels and grid lines. 终端感、深色。</p>
+        <div class="swatches" aria-label="Palette: near-black, grey, lime"><i style="--c:#0b0b0c"></i><i style="--c:#8d8d96"></i><i style="--c:#c6ff00"></i></div>
+      </header>
+      <div class="media">
+        <a href="e-dark/index.html" aria-label="Open Dark desktop homepage"><span class="shot"><img src="screenshots/e-dark-index-desktop.png" alt="Dark variant desktop homepage" loading="lazy"></span></a>
+        <a href="e-dark/index.html" aria-label="Open Dark mobile homepage"><span class="shot shot--phone"><img src="screenshots/e-dark-index-mobile.png" alt="Dark variant mobile homepage" loading="lazy"></span></a>
+      </div>
+      <nav class="links" aria-label="Dark pages">
+        <a href="e-dark/index.html">Home</a>
+        <a href="e-dark/product.html">Product</a>
+        <a href="e-dark/about.html">About</a>
+      </nav>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-row">
+      <span>Studio Site Mockups · 2026</span>
+      <span>Desktop + Mobile captures</span>
+    </div>
+    <p class="note">Screenshots are locally captured from each variant. 所有文案均为占位内容；对比结论见 COMPARISON.md。</p>
+  </div>
+</footer>
+
+</body>
+</html>

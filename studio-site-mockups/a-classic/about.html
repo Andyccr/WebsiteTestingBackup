@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About & Contact — Example Studio (Example / 示例)</title>
+<meta name="description" content="About Example Studio and contact placeholders. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--red:#e30613;--mute:#555;--line:#000;--pad:20px;--gap:20px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+p{margin:0 0 1em}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+.grid>*{min-width:0}
+.ex{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.red{color:var(--red)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 28px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.4;max-width:34em}
+.sec{margin-top:88px;border-top:4px solid var(--line);padding-top:20px}
+.sec-head{align-items:end;margin-bottom:40px}
+.num{font-size:14px;font-weight:800;color:var(--red);letter-spacing:.04em;margin:0}
+.sec-title{font-size:clamp(34px,5vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.shot{position:relative;display:flex;align-items:flex-end;padding:12px;aspect-ratio:1/1;background-color:#efefef;background-image:linear-gradient(45deg,#dedede 25%,transparent 25%,transparent 75%,#dedede 75%),linear-gradient(45deg,#dedede 25%,transparent 25%,transparent 75%,#dedede 75%);background-size:28px 28px;background-position:0 0,14px 14px}
+.shot span{background:#fff;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px}
+.principles>li{border-top:2px solid var(--line);padding:18px 0 24px}
+.principles b{display:block;font-size:24px;letter-spacing:-.02em;margin-bottom:8px}
+.principles span{color:var(--mute)}
+.team>li{display:flex;flex-direction:column;gap:14px;border-top:4px solid var(--line);padding-top:16px}
+.team h3{font-size:26px;letter-spacing:-.02em}
+.team p{margin:0;color:var(--mute)}
+.contact{border-top:2px solid var(--line)}
+.contact>div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:18px 0;border-bottom:2px solid var(--line)}
+.contact dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.contact dd{margin:0;font-size:20px;font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.contact a{text-decoration:none;border-bottom:3px solid var(--red)}
+.contact a:hover{color:var(--red)}
+.big-mail{font-size:clamp(26px,4.4vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1.1;text-decoration:none;border-bottom:6px solid var(--red);display:inline-block;overflow-wrap:anywhere}
+.big-mail:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:12px 20px;border:2px solid var(--line);background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background-color .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn--outline{background:#fff;color:var(--ink)}
+.btn--outline:hover{background:var(--ink);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn-row .btn{flex:1 1 220px}
+.site-header{border-bottom:4px solid var(--line)}
+.topbar{display:flex;flex-direction:column;gap:14px;padding-block:18px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em;text-decoration:none}
+.brand::before{content:"";width:14px;height:14px;background:var(--red)}
+.nav ul{display:flex;gap:24px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--red)}
+.nav a[aria-current="page"]{border-bottom-color:var(--red);font-weight:700}
+.site-footer{background:var(--ink);color:#fff;margin-top:112px;padding:56px 0 32px}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{color:var(--red)}
+.foot-title{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:0 0 16px}
+.foot-list li+li{margin-top:8px}
+.foot-legal{display:flex;flex-direction:column;gap:8px;margin-top:48px;padding-top:20px;border-top:1px solid #444;font-size:13px;color:#bdbdbd}
+.hero{padding-top:56px}
+.hero h1{font-size:clamp(38px,11vw,160px);font-weight:900;letter-spacing:-.045em;line-height:.9}
+.hero .lead{margin-top:28px}
+.hero-bar{height:16px;background:var(--red);margin-top:48px}
+@media (min-width:900px){
+:root{--pad:40px;--gap:24px}
+.topbar{flex-direction:row;justify-content:space-between;align-items:center;padding-block:22px}
+.nav ul{gap:36px}
+.grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.c-1-3{grid-column:1/span 3}
+.c-1-4{grid-column:1/span 4}
+.c-1-5{grid-column:1/span 5}
+.c-1-6{grid-column:1/span 6}
+.c-1-12{grid-column:1/-1}
+.c-4-12{grid-column:4/span 9}
+.c-5-8{grid-column:5/span 4}
+.c-5-12{grid-column:5/span 8}
+.c-7-12{grid-column:7/span 6}
+.c-9-12{grid-column:9/span 4}
+.sec-head{grid-template-columns:repeat(12,minmax(0,1fr));align-items:end}
+.hero{padding-top:88px}
+.hero-bar{margin-top:72px}
+.team{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+.contact>div{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:baseline}
+.contact dt{grid-column:1/span 3}
+.contact dd{grid-column:4/span 9;font-size:22px}
+.foot-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+.foot-legal{flex-direction:row;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="wrap hero" aria-labelledby="about-title">
+    <p class="kicker"><span>About &amp; contact</span><span class="ex">Example / 示例</span></p>
+    <div class="grid">
+      <h1 id="about-title" class="c-1-12">About Example&nbsp;Studio</h1>
+      <p class="lead c-1-6">A placeholder introduction to the studio, its working principles and how to reach the team. <span class="ex">Example / 示例</span></p>
+    </div>
+    <div class="hero-bar" aria-hidden="true"></div>
+  </section>
+
+  <!-- 01 PHILOSOPHY -->
+  <section class="wrap sec" id="philosophy" aria-labelledby="phil-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">01 — Philosophy</p>
+      <h2 id="phil-title" class="sec-title c-4-12">How we work <span class="ex">Example / 示例</span></h2>
+    </div>
+    <div class="grid">
+      <p class="c-1-5" style="font-size:clamp(22px,2.6vw,32px);line-height:1.25;font-weight:500;letter-spacing:-.01em">We believe good software is <strong style="font-weight:800">quiet, exact and easy to leave</strong>. Placeholder statement. <span class="ex">Example / 示例</span></p>
+      <ol class="principles c-7-12">
+        <li><b>01.1 Order</b><span>A strict grid behind every screen and every decision. Example / 示例</span></li>
+        <li><b>01.2 Restraint</b><span>Few features, chosen with care, documented well. Example / 示例</span></li>
+        <li><b>01.3 Honesty</b><span>Clear versioning, plain changelogs, no hidden surprises. Example / 示例</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 02 TEAM -->
+  <section class="wrap sec" id="team" aria-labelledby="team-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">02 — Team</p>
+      <h2 id="team-title" class="sec-title c-4-12">The people <span class="ex">Example / 示例</span></h2>
+    </div>
+    <ul class="team grid" style="gap:24px">
+      <li>
+        <div class="shot" role="img" aria-label="Portrait placeholder"><span>Portrait / 占位</span></div>
+        <h3>Team Member A</h3>
+        <p>Role placeholder — e.g. Design lead. <span class="ex">Example / 示例</span></p>
+      </li>
+      <li>
+        <div class="shot" role="img" aria-label="Portrait placeholder"><span>Portrait / 占位</span></div>
+        <h3>Team Member B</h3>
+        <p>Role placeholder — e.g. Engineering. <span class="ex">Example / 示例</span></p>
+      </li>
+      <li>
+        <div class="shot" role="img" aria-label="Portrait placeholder"><span>Portrait / 占位</span></div>
+        <h3>Team Member C</h3>
+        <p>Role placeholder — e.g. Product &amp; support. <span class="ex">Example / 示例</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 03 CONTACT -->
+  <section class="wrap sec" id="contact" aria-labelledby="contact-title">
+    <div class="grid sec-head">
+      <p class="num c-1-3">03 — Contact</p>
+      <h2 id="contact-title" class="sec-title c-4-12">Get in touch <span class="ex">Example / 示例</span></h2>
+    </div>
+    <div class="grid">
+      <div class="c-1-12">
+        <a class="big-mail" href="mailto:example@example.com">example@example.com</a>
+        <p style="margin-top:12px;color:var(--mute)">Placeholder address. <span class="ex">Example / 示例</span></p>
+      </div>
+      <dl class="contact c-1-12" style="margin:24px 0 0">
+        <div><dt>General</dt><dd><a href="mailto:example@example.com">example@example.com</a> <span class="ex">Example</span></dd></div>
+        <div><dt>Press</dt><dd><a href="mailto:example@example.com">example@example.com</a> <span class="ex">Example</span></dd></div>
+        <div><dt>Support</dt><dd><a href="mailto:example@example.com">example@example.com</a> <span class="ex">Example</span></dd></div>
+        <div><dt>Address</dt><dd>Street address placeholder, City, Country <span class="ex">Example</span></dd></div>
+        <div><dt>Hours</dt><dd>Weekdays, placeholder hours <span class="ex">Example</span></dd></div>
+      </dl>
+      <div class="btn-row c-1-12" style="margin-top:8px">
+        <a class="btn" href="mailto:example@example.com">Email the studio <span aria-hidden="true">→</span></a>
+        <a class="btn btn--outline" href="index.html#newsletter">Newsletter <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid foot-grid">
+      <div class="c-1-4">
+        <p class="foot-title">Example Studio</p>
+        <p style="color:#bdbdbd">Independent software studio. <span class="ex" style="color:#bdbdbd">Example / 示例</span></p>
+      </div>
+      <nav class="c-5-8" aria-label="Footer">
+        <ul class="foot-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="c-9-12">
+        <ul class="foot-list">
+          <li><a href="mailto:example@example.com">example@example.com</a></li>
+          <li><a href="#">Social (placeholder)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Example Studio. All content is placeholder.</span>
+      <span>Example / 示例</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

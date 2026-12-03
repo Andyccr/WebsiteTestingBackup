@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gridnote — Example Studio (Example)</title>
+<meta name="description" content="Gridnote product page — placeholder design mockup (Monochrome variant).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f3f1;--ink:#111111;--ink2:#4b4b4b;--ink3:#86868a;--hair:#cfcfcc;--ph:#e4e4e1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;text-align:left}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--ink)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;min-height:68px;padding-top:16px;padding-bottom:16px}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:24px}
+.top nav a{font-size:14px;text-decoration:none;color:var(--ink2);padding:4px 0}
+.top nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--ink)}
+section{padding:64px 0;border-bottom:1px solid var(--hair)}
+.hero{padding-top:48px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.grid>*{grid-column:1/-1;min-width:0}
+.num{font-size:13px;font-weight:500;color:var(--ink3);letter-spacing:.04em;display:block}
+.crumb{font-size:13px;color:var(--ink3)}
+.crumb a{text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+h1{font-weight:600;letter-spacing:-.035em;line-height:1.02;font-size:clamp(40px,8vw,96px)}
+h2{font-weight:600;letter-spacing:-.02em;line-height:1.1;font-size:clamp(28px,4vw,44px)}
+h3{font-weight:600;font-size:20px;letter-spacing:-.01em;line-height:1.3}
+p{color:var(--ink2);max-width:60ch}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--ink);line-height:1.45;max-width:40ch}
+.mt-s{margin-top:16px}.mt-m{margin-top:32px}.mt-l{margin-top:48px}
+.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);border:1px solid var(--hair);padding:2px 6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 32px;font-size:14px;color:var(--ink2);margin-top:28px;padding-top:20px;border-top:1px solid var(--ink)}
+.meta b{font-weight:600;color:var(--ink)}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid var(--ink);text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);background:transparent}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.ph{background:repeating-linear-gradient(135deg,transparent 0 13px,rgba(0,0,0,.05) 13px 14px),var(--ph);border:1px solid var(--hair);display:flex;align-items:flex-end;padding:12px;font-size:12px;color:var(--ink3);aspect-ratio:4/3}
+.ph.wide{aspect-ratio:16/9}
+.card{border-top:1px solid var(--ink);padding-top:20px;display:flex;flex-direction:column;gap:12px}
+.card p{font-size:15px}
+.more{margin-top:auto;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.rows{list-style:none;border-top:1px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.rows .d{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.rows h3{font-size:17px}
+.rows p{font-size:15px}
+.specs{width:100%;border-collapse:collapse;font-size:15px;border-top:1px solid var(--ink)}
+.specs th,.specs td{text-align:left;padding:14px 12px 14px 0;border-bottom:1px solid var(--hair);vertical-align:top;font-weight:400;color:var(--ink2)}
+.specs th{color:var(--ink);font-weight:500;width:34%}
+.specs thead th{color:var(--ink3);font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:500}
+.site-foot{padding:48px 0;font-size:14px;color:var(--ink2);border-bottom:0}
+.site-foot .grid{row-gap:28px;align-items:start}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.site-foot a{text-decoration:none}
+.site-foot .fine{font-size:12px;color:var(--ink3)}
+@media (min-width:800px){
+  .wrap{padding:0 40px}
+  section{padding:120px 0}
+  .hero{padding-top:96px}
+  .grid>*{grid-column:auto}
+  .s-3{grid-column:span 3}.s-4{grid-column:span 4}.s-5{grid-column:span 5}.s-6{grid-column:span 6}.s-7{grid-column:span 7}.s-8{grid-column:span 8}.s-9{grid-column:span 9}.s-12{grid-column:span 12}
+  .top nav a{font-size:15px}
+  .meta{gap:8px 48px}
+  .btns{flex-direction:row;flex-wrap:wrap}
+  .btns .btn{flex:0 0 auto}
+  .rows li{grid-template-columns:140px minmax(0,1fr);align-items:baseline}
+  .specs th,.specs td{padding-right:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="product.html" aria-current="page">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap grid">
+      <p class="crumb s-12"><a href="index.html#products">Products</a> / Gridnote <span class="tag" style="margin-left:8px">Example / 示例</span></p>
+      <h1 class="s-9 mt-m">Gridnote</h1>
+      <div class="s-12 mt-l">
+        <p class="lead">A structured notes tool for long-form planning, built on a strict page grid.</p>
+        <p class="mt-s">Example / 示例 — product description is a placeholder.</p>
+        <div class="meta">
+          <span><b>Version</b> 2.4.1 <span class="tag">Example</span></span>
+          <span><b>Platforms</b> Windows, macOS, Linux <span class="tag">Example</span></span>
+          <span><b>Updated</b> 2026-11-18 <span class="tag">Example</span></span>
+        </div>
+      </div>
+      <div class="s-5 mt-m">
+        <div class="btns" style="margin-top:0">
+          <a class="btn solid" href="https://itch.io/" rel="noopener" target="_blank">Buy on itch.io</a>
+          <a class="btn" href="https://store.steampowered.com/" rel="noopener" target="_blank">Get on Steam</a>
+          <a class="btn" href="https://gumroad.com/" rel="noopener" target="_blank">Buy on Gumroad</a>
+        </div>
+        <p class="mt-s" style="font-size:13px">Example / 示例 — store links open store homepages as placeholders.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid">
+      <div class="s-12">
+        <span class="num">Screenshots</span>
+      </div>
+      <div class="s-12 mt-s ph wide">Screenshot placeholder — 1600 × 900 — Example / 示例</div>
+      <div class="s-6 ph">Screenshot placeholder 2</div>
+      <div class="s-6 ph">Screenshot placeholder 3</div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap grid">
+      <div class="s-12">
+        <span class="num">01 — Features</span>
+        <h2 class="mt-s">What it does</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> All feature descriptions are placeholders.</p>
+      </div>
+      <article class="s-4 card mt-l"><h3>Grid-based pages</h3><p>Example / 示例 — pages snap to a fixed module grid.</p></article>
+      <article class="s-4 card mt-l"><h3>Local-only storage</h3><p>Example / 示例 — documents stay on the device.</p></article>
+      <article class="s-4 card mt-l"><h3>Keyboard-first</h3><p>Example / 示例 — shortcut-driven editing.</p></article>
+      <article class="s-4 card"><h3>Markdown export</h3><p>Example / 示例 — export placeholder.</p></article>
+      <article class="s-4 card"><h3>PDF export</h3><p>Example / 示例 — export placeholder.</p></article>
+      <article class="s-4 card"><h3>Version history</h3><p>Example / 示例 — history placeholder.</p></article>
+    </div>
+  </section>
+
+  <section id="changelog">
+    <div class="wrap grid">
+      <div class="s-4">
+        <span class="num">02 — Version</span>
+        <h2 class="mt-s">Version 2.4.1</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Version numbers and dates are placeholders.</p>
+      </div>
+      <ul class="rows s-8">
+        <li>
+          <span class="d">2.4.1 · 2026-11-18</span>
+          <div><h3>Fixed export of nested headings</h3><p>Example / 示例 — changelog placeholder.</p></div>
+        </li>
+        <li>
+          <span class="d">2.4.0 · 2026-09-30</span>
+          <div><h3>Keyboard shortcut overlay</h3><p>Example / 示例 — changelog placeholder.</p></div>
+        </li>
+        <li>
+          <span class="d">2.3.0 · 2026-06-12</span>
+          <div><h3>Template gallery</h3><p>Example / 示例 — changelog placeholder.</p></div>
+        </li>
+        <li>
+          <span class="d">2.2.2 · 2026-03-04</span>
+          <div><h3>Performance on large documents</h3><p>Example / 示例 — changelog placeholder.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="requirements">
+    <div class="wrap grid">
+      <div class="s-4">
+        <span class="num">03 — Requirements</span>
+        <h2 class="mt-s">System requirements</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Values are illustrative, not verified.</p>
+      </div>
+      <div class="s-8" style="overflow-x:auto">
+        <table class="specs">
+          <thead>
+            <tr><th scope="col" style="text-transform:uppercase">Component</th><th scope="col">Minimum</th><th scope="col">Recommended</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">OS</th><td>Windows 10 (64-bit) / macOS 12 / Linux (Example)</td><td>Windows 11 / macOS 14 / Linux (Example)</td></tr>
+            <tr><th scope="row">Processor</th><td>Dual-core 2 GHz (Example)</td><td>Quad-core 3 GHz (Example)</td></tr>
+            <tr><th scope="row">Memory</th><td>4 GB RAM (Example)</td><td>8 GB RAM (Example)</td></tr>
+            <tr><th scope="row">Storage</th><td>200 MB free (Example)</td><td>1 GB free (Example)</td></tr>
+            <tr><th scope="row">Display</th><td>1280 × 800 (Example)</td><td>1920 × 1080 (Example)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="get">
+    <div class="wrap grid">
+      <div class="s-12">
+        <span class="num">04 — Get it</span>
+        <h2 class="mt-s">Where to buy</h2>
+        <p class="mt-s"><span class="tag">Example / 示例</span> Store listings are placeholders.</p>
+      </div>
+      <article class="s-4 card mt-l">
+        <h3>itch.io</h3>
+        <p>Example / 示例 — listing placeholder.</p>
+        <a class="more" href="https://itch.io/" rel="noopener" target="_blank">Open itch.io &rarr;</a>
+      </article>
+      <article class="s-4 card mt-l">
+        <h3>Steam</h3>
+        <p>Example / 示例 — listing placeholder.</p>
+        <a class="more" href="https://store.steampowered.com/" rel="noopener" target="_blank">Open Steam &rarr;</a>
+      </article>
+      <article class="s-4 card mt-l">
+        <h3>Gumroad</h3>
+        <p>Example / 示例 — listing placeholder.</p>
+        <a class="more" href="https://gumroad.com/" rel="noopener" target="_blank">Open Gumroad &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="s-4">
+      <a class="brand" href="index.html">Example Studio</a>
+      <p class="mt-s fine">Example / 示例 — placeholder studio.</p>
+    </div>
+    <nav class="s-4" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="s-4">
+      <a href="mailto:example@example.com">example@example.com</a>
+      <p class="mt-s fine">&copy; 2026 Example Studio. All names and content are placeholders.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

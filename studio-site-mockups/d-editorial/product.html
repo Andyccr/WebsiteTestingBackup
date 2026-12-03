@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gridnote — Example Studio (Example / 示例)</title>
+<meta name="description" content="Gridnote — placeholder product page. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f3ef;--ink:#121212;--mute:#66665f;--rule:#c9c7bf;--accent:#ff5a00;--tint:#e9e7e0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.5 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+ul{padding:0;list-style:none}
+h1{font-size:clamp(40px,6.4vw,84px);line-height:.98;letter-spacing:-.03em;font-weight:700}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;font-weight:700}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+p{max-width:62ch}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);column-gap:24px}
+.grid>*{min-width:0}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.meta{font-size:11px;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.ex{color:var(--accent)}
+.topstrip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:2px solid var(--ink)}
+.brand{font-weight:700;font-size:18px;letter-spacing:-.01em;text-decoration:none}
+.nav{display:flex;gap:20px;font-size:14px}
+.nav a{text-decoration:none}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
+.crumbs{padding:14px 0 0}
+.crumbs a{text-decoration:none}
+.crumbs a:hover{color:var(--accent)}
+.hero{padding:32px 0 0}
+.hero .grid{row-gap:20px}
+.lead{font-size:18px;line-height:1.45}
+.sec{padding:48px 0;border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;gap:12px;align-items:baseline;margin-bottom:24px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.specs{border-top:2px solid var(--ink)}
+.specs>div{padding:12px 0;border-bottom:1px solid var(--rule)}
+.specs dt{margin-bottom:4px}
+.specs dd{font-size:15px;font-weight:500}
+.ph{background:repeating-linear-gradient(45deg,#dedcd4 0 1px,transparent 1px 12px),var(--tint);border:1px solid var(--rule);aspect-ratio:16/10;display:flex;align-items:flex-end;padding:10px}
+.ph.sm{aspect-ratio:4/3}
+.ph-label{background:var(--paper);padding:2px 6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.feat{border-top:1px solid var(--rule);padding:16px 0;row-gap:8px}
+.feat .idx{font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.btns{display:flex;flex-direction:column;gap:0;border-top:2px solid var(--ink)}
+.store{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.store:hover .store-name{color:var(--accent)}
+.store-name{font-weight:600;font-size:16px}
+.store-go{font-size:14px;font-weight:600;border:1px solid var(--ink);padding:10px 16px;white-space:nowrap}
+.store:hover .store-go{background:var(--ink);color:var(--paper)}
+.store-primary .store-go{background:var(--accent);border-color:var(--accent);color:#fff}
+.store-primary:hover .store-go{background:var(--ink);border-color:var(--ink)}
+.tbl-wrap{overflow-x:auto;border-top:2px solid var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:500}
+td.num{white-space:nowrap}
+.site-foot{padding:40px 0 24px;background:var(--ink);color:var(--paper)}
+.site-foot .meta{color:#a9a9a2}
+.site-foot a{text-decoration:none}
+.site-foot a:hover{color:var(--accent)}
+.foot-links{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.foot-bottom{margin-top:32px;padding-top:12px;border-top:1px solid #3a3a38;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (min-width:768px){
+  .wrap{padding:0 32px}
+  .grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .c-2{grid-column:span 2}.c-3{grid-column:span 3}.c-4{grid-column:span 4}.c-5{grid-column:span 5}
+  .c-6{grid-column:span 6}.c-7{grid-column:span 7}.c-8{grid-column:span 8}.c-9{grid-column:span 9}
+  .c-10{grid-column:span 10}.c-12{grid-column:span 12}
+  .sec{padding:72px 0}
+  .hero{padding:48px 0 0}
+  .feat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="topstrip meta">
+      <span>Example / 示例 — all content on this page is placeholder</span>
+      <span class="num">Product · Gridnote · v2.4.1</span>
+    </div>
+    <div class="bar">
+      <a class="brand" href="index.html">Example Studio</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="product.html" aria-current="page">Products</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO / TITLE -->
+  <section class="hero">
+    <div class="wrap">
+      <nav class="crumbs meta" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> / <a href="product.html">Products</a> / <span>Gridnote</span>
+      </nav>
+    </div>
+    <div class="wrap grid" style="margin-top:20px">
+      <h1 class="c-8">Gridnote</h1>
+      <p class="c-4 meta" style="align-self:end">Example / 示例 — placeholder product</p>
+      <p class="c-7 lead">Structured note-taking on a fixed grid. This is placeholder copy for layout review only.</p>
+    </div>
+    <div class="wrap" style="margin-top:32px">
+      <dl class="specs grid">
+        <div class="c-3"><dt class="meta">Version</dt><dd class="num">v2.4.1</dd></div>
+        <div class="c-3"><dt class="meta">Released</dt><dd class="num">2026-11-14</dd></div>
+        <div class="c-3"><dt class="meta">Platforms</dt><dd>Win · macOS · Linux</dd></div>
+        <div class="c-3"><dt class="meta">Price</dt><dd class="num">$00.00 <span class="ex meta">Example</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="sec" id="screenshots">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Screenshots</span><span class="meta ex">/ Example · placeholders</span></div>
+      <div class="grid shots" style="row-gap:16px">
+        <div class="c-12 ph" role="img" aria-label="Screenshot placeholder"><span class="ph-label">Screenshot 01 — placeholder</span></div>
+        <div class="c-6 ph sm" role="img" aria-label="Screenshot placeholder"><span class="ph-label">Screenshot 02 — placeholder</span></div>
+        <div class="c-6 ph sm" role="img" aria-label="Screenshot placeholder"><span class="ph-label">Screenshot 03 — placeholder</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="sec" id="features">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">Features</span></div>
+        <p class="meta">Key capabilities <span class="ex">/ Example</span></p>
+      </div>
+      <div class="c-9 grid feat-grid" style="row-gap:0">
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.01</span><h3>Fixed-grid layout</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.02</span><h3>Tabular export</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.03</span><h3>Keyboard-first input</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.04</span><h3>Local-only storage</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.05</span><h3>Plain-text backups</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+        <div class="feat grid" style="grid-template-columns:minmax(0,1fr)">
+          <span class="idx">F.06</span><h3>Dark and light themes</h3><p class="meta">Placeholder feature description. 示例文字。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PURCHASE -->
+  <section class="sec" id="buy">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Get Gridnote</span></div>
+        <p class="meta">Storefronts <span class="ex">/ Example links</span></p>
+      </div>
+      <div class="c-9">
+        <div class="btns">
+          <a class="store store-primary" href="https://itch.io/" target="_blank" rel="noopener">
+            <span><span class="store-name">itch.io</span><br><span class="meta">Name your price · Example</span></span>
+            <span class="store-go">Buy on itch.io →</span>
+          </a>
+          <a class="store" href="https://store.steampowered.com/" target="_blank" rel="noopener">
+            <span><span class="store-name">Steam</span><br><span class="meta">Windows · macOS · Linux · Example</span></span>
+            <span class="store-go">Buy on Steam →</span>
+          </a>
+          <a class="store" href="https://gumroad.com/" target="_blank" rel="noopener">
+            <span><span class="store-name">Gumroad</span><br><span class="meta">Direct download · Example</span></span>
+            <span class="store-go">Buy on Gumroad →</span>
+          </a>
+        </div>
+        <p class="meta" style="margin-top:12px">Links point to the storefront homepages as placeholders. 示例链接。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANGELOG -->
+  <section class="sec" id="changelog">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Version &amp; changelog</span></div>
+        <p class="meta">Release history <span class="ex">/ Example data</span></p>
+      </div>
+      <div class="c-9 tbl-wrap">
+        <table>
+          <thead>
+            <tr><th>Version</th><th>Date</th><th>Type</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">2.4.1</td><td class="num">2026-11-14</td><td>Fix</td><td>Placeholder: column width export corrected.</td></tr>
+            <tr><td class="num">2.4.0</td><td class="num">2026-08-07</td><td>Minor</td><td>Placeholder: dark theme contrast pass; new shortcut map.</td></tr>
+            <tr><td class="num">2.3.2</td><td class="num">2026-05-21</td><td>Fix</td><td>Placeholder: crash on empty grid sheet.</td></tr>
+            <tr><td class="num">2.3.0</td><td class="num">2026-03-02</td><td>Minor</td><td>Placeholder: plain-text backup format added.</td></tr>
+            <tr><td class="num">2.0.0</td><td class="num">2025-11-10</td><td>Major</td><td>Placeholder: layout engine rewritten.</td></tr>
+          </tbody>
+        </table>
+        <p class="meta" style="margin-top:10px">All versions and dates are examples. 示例数据。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEM REQUIREMENTS -->
+  <section class="sec" id="requirements">
+    <div class="wrap grid">
+      <div class="c-3">
+        <div class="sec-head"><span class="sec-num">05</span><span class="sec-title">System requirements</span></div>
+        <p class="meta">Minimum / recommended <span class="ex">/ Example</span></p>
+      </div>
+      <div class="c-9 tbl-wrap">
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Minimum</th><th>Recommended</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>OS</td><td>Windows 10 · macOS 12 · Linux (64-bit)</td><td>Windows 11 · macOS 14 · Linux (64-bit)</td></tr>
+            <tr><td>CPU</td><td class="num">Dual-core 2.0 GHz</td><td class="num">Quad-core 2.5 GHz</td></tr>
+            <tr><td>Memory</td><td class="num">4 GB RAM</td><td class="num">8 GB RAM</td></tr>
+            <tr><td>Storage</td><td class="num">200 MB free</td><td class="num">1 GB free</td></tr>
+            <tr><td>Display</td><td class="num">1280 × 720</td><td class="num">1920 × 1080</td></tr>
+          </tbody>
+        </table>
+        <p class="meta" style="margin-top:10px">Placeholder values for layout review. 示例数据，非真实规格。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c-4">
+      <div class="brand">Example Studio</div>
+      <p class="meta" style="margin-top:8px">Placeholder studio · Example / 示例</p>
+    </div>
+    <nav class="c-4 foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="c-4 foot-links">
+      <a href="mailto:example@example.com">example@example.com</a>
+      <span class="meta">City, Country — placeholder</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-bottom meta">
+      <span>© Example Studio. Example / 示例</span>
+      <span class="num">v0.0 · layout mockup</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

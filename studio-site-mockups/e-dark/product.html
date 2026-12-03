@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product A — Example Studio (Example / 示例)</title>
+<meta name="description" content="Product A detail page mockup. Placeholder content / 示例内容.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0c;--bg-2:#121214;--line:#26262a;--line-2:#3a3a40;--text:#ededf0;--muted:#8d8d96;--accent:#c6ff00;--max:1280px;--gut:20px}
+@media (min-width:768px){:root{--gut:40px}}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{background:var(--bg);color:var(--text);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,var(--max));pointer-events:none;z-index:-1;background-image:linear-gradient(to right,rgba(255,255,255,.05) 1px,transparent 1px);background-size:calc(100% / 12) 100%}
+a{color:inherit}
+ul,dl{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:24px}
+.mono,.eyebrow,.crumbs,.tag,.num,.ph,.strip,.rows time,.spec,dt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.strip{border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.strip .wrap{padding-top:8px;padding-bottom:8px}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;text-decoration:none}
+.brand-mark{width:14px;height:14px;background:var(--accent)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.nav a{color:var(--muted);text-decoration:none}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--text)}
+.nav a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent);padding-bottom:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.crumbs{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:28px;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs a{text-decoration:none;color:var(--muted)}
+.crumbs a:hover{color:var(--text)}
+.hero{padding:48px 0 80px}
+.hero-main{grid-column:1/-1;min-width:0}
+.hero-shot{grid-column:1/-1;min-width:0}
+h1{font-size:clamp(48px,9vw,120px);line-height:.94;letter-spacing:-.045em;font-weight:700;margin-bottom:24px}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:600}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em;font-weight:600}
+p{color:var(--muted);max-width:62ch;overflow-wrap:break-word}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.45;color:var(--text);max-width:40ch}
+.tag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-2);padding:3px 6px;line-height:1.3}
+.meta-row{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.meta-row b{display:block;color:var(--text);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.meta-row span{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.btn-row{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:14px 20px;border:1px solid var(--line-2);color:var(--text);text-decoration:none;font-size:15px;font-weight:500;transition:border-color .15s,background .15s;min-width:0}
+.btn:hover{border-color:var(--text)}
+.btn small{font-size:12px;color:var(--muted);font-weight:400;white-space:nowrap}
+.btn--accent{background:var(--accent);border-color:var(--accent);color:#0b0b0c;font-weight:600}
+.btn--accent small{color:#2b3500}
+.btn--accent:hover{background:#d8ff4d;border-color:#d8ff4d}
+.btn-note{font-size:13px;margin-top:12px}
+.ph{position:relative;background:repeating-linear-gradient(135deg,#17171a 0 12px,#1d1d21 12px 24px);border:1px solid var(--line);display:flex;align-items:flex-end;padding:10px 12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);min-width:0}
+.ph--main{aspect-ratio:16/10}
+.ph--thumb{aspect-ratio:16/10}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+section.block{padding:88px 0;border-top:1px solid var(--line)}
+.side,.main{grid-column:1/-1;min-width:0}
+.num{color:var(--accent);font-size:13px;letter-spacing:.04em;margin-bottom:12px}
+.side p{margin-top:16px}
+.feat{border-top:1px solid var(--line)}
+.feat li{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:8px 20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.feat .n{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--accent);padding-top:3px}
+.feat h3{margin-bottom:6px}
+.feat p{font-size:15px}
+.release{border-top:1px solid var(--line);padding:28px 0;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.release header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline}
+.release h3{font-size:24px;letter-spacing:-.02em}
+.release time{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--muted)}
+.release ul{list-style:none;display:grid;gap:8px}
+.release li{font-size:15px;color:var(--muted);padding-left:18px;position:relative}
+.release li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:var(--line-2)}
+.release li b{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:400;color:var(--text);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
+.reqs{border-top:1px solid var(--line)}
+.reqs div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.reqs dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.reqs dd{font-size:16px;color:var(--text);overflow-wrap:break-word}
+.stores{display:grid;grid-template-columns:minmax(0,1fr);border:1px solid var(--line)}
+.store{display:flex;flex-direction:column;gap:12px;padding:24px;border-bottom:1px solid var(--line);text-decoration:none;min-width:0}
+.store:last-child{border-bottom:0}
+.store:hover{background:var(--bg-2)}
+.store h3{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.store h3 span{color:var(--accent);font-size:18px}
+.store p{font-size:14px}
+.site-footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:14px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.foot h4{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:400;margin-bottom:12px}
+.foot ul{list-style:none;display:grid;gap:8px}
+.foot a{text-decoration:none;color:var(--muted)}
+.foot a:hover{color:var(--text)}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (min-width:600px){
+  .btn-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .btn{flex-direction:column;align-items:flex-start;justify-content:center}
+  .thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stores{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .store{border-bottom:0;border-right:1px solid var(--line)}
+  .store:last-child{border-right:0}
+  .reqs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+  .reqs div{grid-template-columns:minmax(0,160px) minmax(0,1fr);align-items:baseline}
+}
+@media (min-width:900px){
+  .hero{padding:72px 0 104px}
+  .hero-main{grid-column:1/span 5}
+  .hero-shot{grid-column:7/span 6}
+  .hero-shot .ph--main{aspect-ratio:4/3}
+  .side{grid-column:1/span 3}
+  .main{grid-column:5/span 8}
+  .release{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}
+  .release > div:first-child{display:none}
+  .foot{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
+  .btn-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .reqs{grid-template-columns:minmax(0,1fr)}
+  .reqs div{grid-template-columns:minmax(0,200px) minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">Design mockup · Example content / 设计稿 · 示例内容</div></div>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Example Studio</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="index.html#products" aria-current="page">Products</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero / purchase -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div class="hero-main">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><a href="index.html#products">Products</a><span>/</span><span>Product A</span>
+        </nav>
+        <h1>Product A</h1>
+        <p class="lead">A placeholder one-line description of a desktop utility for focused work. <span class="tag">Example / 示例</span></p>
+
+        <div class="meta-row">
+          <div><span>Version</span><b>v1.4.0</b></div>
+          <div><span>Released</span><b>2026.11.18</b></div>
+          <div><span>Platforms</span><b>Win / Mac / Linux</b></div>
+        </div>
+
+        <div class="btn-row" aria-label="Where to buy">
+          <a class="btn btn--accent" href="https://itch.io/" target="_blank" rel="noopener noreferrer">Buy on itch.io <small>Example ↗</small></a>
+          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer">Buy on Steam <small>Example ↗</small></a>
+          <a class="btn" href="https://gumroad.com/" target="_blank" rel="noopener noreferrer">Buy on Gumroad <small>Example ↗</small></a>
+        </div>
+        <p class="btn-note">Store links are placeholders pointing to store home pages. / 购买链接为占位。</p>
+      </div>
+
+      <div class="hero-shot">
+        <div class="ph ph--main">Screenshot 01 · 16:10 placeholder · Example</div>
+        <div class="thumbs">
+          <div class="ph ph--thumb">Shot 02</div>
+          <div class="ph ph--thumb">Shot 03</div>
+          <div class="ph ph--thumb">Shot 04</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 Features -->
+  <section class="block" id="features">
+    <div class="wrap grid">
+      <div class="side">
+        <p class="num">01</p>
+        <h2>Features</h2>
+        <p>Placeholder feature list. <span class="tag">Example / 示例</span></p>
+      </div>
+      <div class="main">
+        <ul class="feat">
+          <li><span class="n">01</span><div><h3>Feature one</h3><p>Example description of the first feature. Placeholder text only.</p></div></li>
+          <li><span class="n">02</span><div><h3>Feature two</h3><p>Example description of a second feature, such as a keyboard-first workflow.</p></div></li>
+          <li><span class="n">03</span><div><h3>Feature three</h3><p>Example description of local-first data storage. Placeholder text.</p></div></li>
+          <li><span class="n">04</span><div><h3>Feature four</h3><p>Example description of export options. Placeholder text.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Changelog -->
+  <section class="block" id="changelog">
+    <div class="wrap grid">
+      <div class="side">
+        <p class="num">02</p>
+        <h2>Changelog</h2>
+        <p>Version history placeholders. <span class="tag">Example / 示例</span></p>
+      </div>
+      <div class="main">
+        <article class="release">
+          <div></div>
+          <div>
+            <header><h3>v1.4.0</h3><time datetime="2026-11-18">2026.11.18</time></header>
+            <ul style="margin-top:16px">
+              <li><b>Added</b>Example feature placeholder entry.</li>
+              <li><b>Changed</b>Example adjustment to a default setting.</li>
+              <li><b>Fixed</b>Example bug fix placeholder entry.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="release">
+          <div></div>
+          <div>
+            <header><h3>v1.3.2</h3><time datetime="2026-10-02">2026.10.02</time></header>
+            <ul style="margin-top:16px">
+              <li><b>Fixed</b>Example crash-on-startup placeholder entry.</li>
+              <li><b>Changed</b>Example performance tweak.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="release">
+          <div></div>
+          <div>
+            <header><h3>v1.3.0</h3><time datetime="2026-08-21">2026.08.21</time></header>
+            <ul style="margin-top:16px">
+              <li><b>Added</b>Example initial export option.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Requirements -->
+  <section class="block" id="requirements">
+    <div class="wrap grid">
+      <div class="side">
+        <p class="num">03</p>
+        <h2>System requirements</h2>
+        <p>Placeholder values. <span class="tag">Example / 示例</span></p>
+      </div>
+      <div class="main">
+        <dl class="reqs">
+          <div><dt>Operating system</dt><dd>Windows 10 or later · macOS 12 or later · Linux (Example)</dd></div>
+          <div><dt>Processor</dt><dd>Example dual-core 2 GHz or better</dd></div>
+          <div><dt>Memory</dt><dd>Example 4 GB RAM</dd></div>
+          <div><dt>Storage</dt><dd>Example 200 MB available space</dd></div>
+          <div><dt>Display</dt><dd>Example 1280 × 720 minimum resolution</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Availability -->
+  <section class="block" id="availability">
+    <div class="wrap grid">
+      <div class="side">
+        <p class="num">04</p>
+        <h2>Availability</h2>
+        <p>Storefront links are placeholders. <span class="tag">Example / 示例</span></p>
+      </div>
+      <div class="main">
+        <div class="stores">
+          <a class="store" href="https://itch.io/" target="_blank" rel="noopener noreferrer">
+            <h3>itch.io <span>↗</span></h3>
+            <p>Example storefront listing for Product A. Placeholder.</p>
+          </a>
+          <a class="store" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer">
+            <h3>Steam <span>↗</span></h3>
+            <p>Example storefront listing for Product A. Placeholder.</p>
+          </a>
+          <a class="store" href="https://gumroad.com/" target="_blank" rel="noopener noreferrer">
+            <h3>Gumroad <span>↗</span></h3>
+            <p>Example storefront listing for Product A. Placeholder.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--text)"><span class="brand-mark" aria-hidden="true"></span>Example Studio</a>
+        <p style="margin-top:12px">Placeholder studio description. Example / 示例</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:example@example.com">example@example.com</a></li>
+          <li><a href="about.html#contact">Contact page</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Example Studio. All rights reserved. Example / 示例</span>
+      <span>Design mockup</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
