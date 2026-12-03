@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Studio — Independent software studio (Example / 示例)</title>
+<meta name="description" content="Example Studio — placeholder homepage design. Example / 示例.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--mute:#4a4a4a;--grey-1:#f3f3f3;--grey-2:#e2e2e2;--rule:#bdbdbd;--accent:#1f3fbf;--pad:20px;--gap:20px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,ul,ol,dl,dd,dt{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+.grid>*{min-width:0}
+.meta{font-size:12px;line-height:1.45;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.sec-num{font-size:14px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.brand{font-size:18px;font-weight:800;letter-spacing:-.01em;text-decoration:none}
+.site-head .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding:18px 0;border-bottom:4px solid var(--ink)}
+.nav ul{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--accent)}
+.nav a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent);font-weight:700}
+.hero{padding:40px 0 48px}
+.kicker{display:flex;flex-wrap:wrap;gap:6px 14px}
+h1{font-size:clamp(44px,9vw,120px);font-weight:800;letter-spacing:-.04em;line-height:.95;margin-top:20px}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:32em}
+.lead .meta{display:block;margin-top:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-content:end}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:12px 20px;border:2px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background-color .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn--primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn--primary:hover{background:#fff;color:var(--accent)}
+.btn--outline{background:#fff;color:var(--ink)}
+.btn--outline:hover{background:var(--ink);color:#fff}
+.cta .btn{flex:1 1 220px}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink)}
+.facts>div{display:grid;gap:6px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.facts dd{font-size:18px;font-weight:600}
+.sec{margin-top:72px;border-top:4px solid var(--ink);padding-top:20px}
+.sec-head{display:grid;gap:12px;margin-bottom:36px}
+.sec-title{font-size:clamp(32px,4.6vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.sec-head .meta{margin-top:8px}
+.lead-sm{font-size:18px;line-height:1.5;max-width:34em}
+.principles>li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:2px solid var(--ink)}
+.principles h3{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:6px}
+.principles p{color:var(--mute)}
+.principles .num{font-size:14px;font-weight:700;color:var(--accent);padding-top:4px}
+.card{display:flex;flex-direction:column;gap:14px;padding-top:16px;border-top:4px solid var(--ink);text-decoration:none;color:var(--ink)}
+.card h3{font-size:32px;font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.card p{color:var(--mute)}
+.card:hover h3{color:var(--accent)}
+.card .more{margin-top:auto;font-weight:700;font-size:15px}
+.shot{position:relative;display:flex;align-items:flex-end;aspect-ratio:4/3;padding:12px;background-color:var(--grey-1);background-image:repeating-linear-gradient(135deg,var(--grey-2) 0 1px,transparent 1px 14px);border:1px solid var(--rule)}
+.tag{display:inline-block;background:#fff;padding:4px 8px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--rule)}
+.tbl thead th{border-bottom:2px solid var(--ink);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.tbl td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.nl{display:grid;gap:12px}
+.nl label{display:block;margin-bottom:8px}
+.nl input{width:100%;min-width:0;height:56px;padding:0 16px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);font:inherit;font-size:16px}
+.nl .btn{min-height:56px;width:100%;justify-content:center}
+.site-foot{margin-top:96px;border-top:4px solid var(--ink);padding:40px 0 24px}
+.foot-nav ul{display:grid;gap:8px;margin-top:12px;font-size:15px}
+.foot-legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:40px;padding-top:16px;border-top:1px solid var(--rule)}
+@media (min-width:900px){
+:root{--pad:40px;--gap:24px}
+.grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.c1-3{grid-column:1/span 3}
+.c1-4{grid-column:1/span 4}
+.c1-5{grid-column:1/span 5}
+.c1-6{grid-column:1/span 6}
+.c1-8{grid-column:1/span 8}
+.c1-12{grid-column:1/-1}
+.c4-12{grid-column:4/span 9}
+.c5-8{grid-column:5/span 4}
+.c5-12{grid-column:5/span 8}
+.c7-12{grid-column:7/span 6}
+.c9-12{grid-column:9/span 4}
+.hero{padding:72px 0 88px}
+.sec{margin-top:112px;padding-top:24px}
+.sec-head{grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;column-gap:24px}
+.facts{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;border-top:2px solid var(--ink)}
+.facts>div{border-bottom:0;padding:16px 0 0}
+.nl{grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.nl .btn{width:auto;min-width:200px}
+.foot-nav ul{margin-top:12px}
+}
+@media (max-width:699px){
+.tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+.tbl tr{padding:12px 0;border-bottom:2px solid var(--ink)}
+.tbl td{border:0;padding:4px 0}
+.tbl td::before{content:attr(data-label);display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.tbl td.num{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Example Studio</a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="grid">
+      <p class="meta kicker c1-12"><span>Independent software studio</span><span aria-hidden="true">/</span><span>Example / 示例</span></p>
+      <h1 id="hero-title" class="c1-12">Software for precise, unhurried work.</h1>
+      <div class="c1-6" style="margin-top:8px">
+        <p class="lead">Example Studio designs and maintains a small set of focused desktop and web tools. Placeholder copy for layout review.</p>
+        <span class="meta">Example / 示例</span>
+      </div>
+      <div class="cta c7-12">
+        <a class="btn btn--primary" href="product.html">View products <span aria-hidden="true">→</span></a>
+        <a class="btn btn--outline" href="about.html">About the studio <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <dl class="facts" style="margin-top:56px">
+      <div>
+        <dt class="meta">Products listed</dt>
+        <dd class="num">Three (Example)</dd>
+      </div>
+      <div>
+        <dt class="meta">Platforms</dt>
+        <dd>Windows · macOS · Linux <span class="meta">Example</span></dd>
+      </div>
+      <div>
+        <dt class="meta">Latest release</dt>
+        <dd class="num">Gridnote v2.4.1 <span class="meta">Example</span></dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- 01 STUDIO -->
+  <section class="wrap sec" id="studio" aria-labelledby="studio-title">
+    <div class="grid sec-head">
+      <div class="c1-3">
+        <p class="sec-num">01</p>
+        <p class="meta">Studio · Example / 示例</p>
+      </div>
+      <h2 id="studio-title" class="sec-title c4-12">Who we are</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm"><strong>Example Studio</strong> is a placeholder for an independent software studio. We build a small number of products and keep each one simple, legible and maintained.</p>
+        <p class="meta" style="margin-top:16px">Example / 示例</p>
+      </div>
+      <ol class="principles c7-12">
+        <li>
+          <span class="num">01.1</span>
+          <div><h3>Restraint</h3><p>Fewer features, carefully chosen. Example / 示例</p></div>
+        </li>
+        <li>
+          <span class="num">01.2</span>
+          <div><h3>Clarity</h3><p>One grid per screen, one type scale per product. Example / 示例</p></div>
+        </li>
+        <li>
+          <span class="num">01.3</span>
+          <div><h3>Longevity</h3><p>Software that keeps working for years after launch. Example / 示例</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 02 PRODUCTS -->
+  <section class="wrap sec" id="products" aria-labelledby="products-title">
+    <div class="grid sec-head">
+      <div class="c1-3">
+        <p class="sec-num">02</p>
+        <p class="meta">Featured products · Example / 示例</p>
+      </div>
+      <h2 id="products-title" class="sec-title c4-12">Selected work</h2>
+    </div>
+    <div class="grid">
+      <a class="card c1-4" href="product.html">
+        <div class="shot" role="img" aria-label="Screenshot placeholder"><span class="tag">Screenshot / 截图占位</span></div>
+        <p class="meta"><span class="num">P-01</span> · <span class="num">v1.8.0</span> · Win · macOS</p>
+        <h3>Product A</h3>
+        <p>A general-purpose planning utility. Example / 示例</p>
+        <span class="more">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card c5-8" href="product.html">
+        <div class="shot" role="img" aria-label="Screenshot placeholder"><span class="tag">Screenshot / 截图占位</span></div>
+        <p class="meta"><span class="num">P-02</span> · <span class="num">v2.4.1</span> · Win · macOS · Linux</p>
+        <h3>Gridnote</h3>
+        <p>A structured note-taking tool built on a fixed column grid. Example / 示例</p>
+        <span class="more">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card c9-12" href="product.html">
+        <div class="shot" role="img" aria-label="Screenshot placeholder"><span class="tag">Screenshot / 截图占位</span></div>
+        <p class="meta"><span class="num">P-03</span> · <span class="num">v0.9.3</span> · Web · Android</p>
+        <h3>Fieldmap</h3>
+        <p>A tool for annotating maps and site surveys offline. Example / 示例</p>
+        <span class="more">View product <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 03 NEWS / CHANGELOG -->
+  <section class="wrap sec" id="news" aria-labelledby="news-title">
+    <div class="grid sec-head">
+      <div class="c1-3">
+        <p class="sec-num">03</p>
+        <p class="meta">News &amp; changelog · Example / 示例</p>
+      </div>
+      <h2 id="news-title" class="sec-title c4-12">Recent updates</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-12">
+        <table class="tbl">
+          <caption class="meta" style="text-align:left;caption-side:bottom;padding-top:12px">All entries are placeholders. Example / 示例</caption>
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Product</th><th scope="col">Version</th><th scope="col">Note</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num" data-label="Date"><time datetime="2026-11-14">2026-11-14</time></td>
+              <td data-label="Product">Gridnote</td>
+              <td class="num" data-label="Version">2.4.1</td>
+              <td data-label="Note">Placeholder: fixed export of column widths. <span class="meta">Example</span></td>
+            </tr>
+            <tr>
+              <td class="num" data-label="Date"><time datetime="2026-10-02">2026-10-02</time></td>
+              <td data-label="Product">Fieldmap</td>
+              <td class="num" data-label="Version">0.9.3</td>
+              <td data-label="Note">Placeholder: offline sync queue improvements. <span class="meta">Example</span></td>
+            </tr>
+            <tr>
+              <td class="num" data-label="Date"><time datetime="2026-09-18">2026-09-18</time></td>
+              <td data-label="Product">Product A</td>
+              <td class="num" data-label="Version">1.8.0</td>
+              <td data-label="Note">Placeholder: keyboard shortcut map updated. <span class="meta">Example</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 NEWSLETTER -->
+  <section class="wrap sec" id="newsletter" aria-labelledby="nl-title">
+    <div class="grid sec-head">
+      <div class="c1-3">
+        <p class="sec-num">04</p>
+        <p class="meta">Newsletter · Example / 示例</p>
+      </div>
+      <h2 id="nl-title" class="sec-title c4-12">Release notes, occasionally.</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm">A placeholder subscription form. Frontend only: no data is sent and the action is a dummy link.</p>
+        <p class="meta" style="margin-top:16px">Example / 示例</p>
+      </div>
+      <form class="nl c7-12" action="#" method="post">
+        <div>
+          <label class="meta" for="nl-email">Email address</label>
+          <input id="nl-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <button class="btn btn--primary" type="submit">Subscribe <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c1-4">
+      <p class="brand">Example Studio</p>
+      <p class="meta" style="margin-top:8px">Independent software studio · Example / 示例</p>
+    </div>
+    <nav class="c5-8 foot-nav" aria-label="Footer">
+      <p class="meta">Site</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="c9-12 foot-nav">
+      <p class="meta">Contact</p>
+      <ul>
+        <li><a href="mailto:example@example.com">example@example.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal meta">
+    <span>© Example Studio. All content is placeholder.</span>
+    <span>Example / 示例</span>
+  </div>
+</footer>
+
+</body>
+</html>
