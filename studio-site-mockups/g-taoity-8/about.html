@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="about.meta.title">About — Taoity (Example / 示例)</title>
+<meta name="description" content="About Taoity, an independent software studio standing at the crossroads of the humanities and technology. Our first product is Iron and Emperors. Contact details are examples. Example / 示例." data-i18n="about.meta.description">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%23f6f3ec'/%3E%3Crect%20width='14'%20height='14'%20fill='%231c1b19'/%3E%3Crect%20x='18'%20width='14'%20height='14'%20fill='%231f3a32'/%3E%3Crect%20y='18'%20width='14'%20height='14'%20fill='%231f3a32'/%3E%3Crect%20x='18'%20y='18'%20width='14'%20height='14'%20fill='%231c1b19'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Taoity — home" data-i18n-aria-label="nav.brandHome">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M25.96 10.25A11.5 11.5 0 1 1 18.98 4.89" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="16" cy="16" r="2.6" fill="#2f7a64"/>
+      </svg>
+      <span class="brand-word">TAOITY</span>
+    </a>
+    <div class="nav-group">
+      <nav class="nav" aria-label="Primary" data-i18n-aria-label="nav.primary">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="product.html" data-i18n="nav.products">Products</a></li>
+          <li><a href="about.html" aria-current="page" data-i18n="nav.about">About</a></li>
+        </ul>
+      </nav>
+      <label class="lang"><span class="sr-only" data-i18n="nav.language">Language</span><select id="lang-select" aria-label="Language" data-i18n-aria-label="nav.language"><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero hero--about" aria-labelledby="about-title">
+   <div class="wrap">
+    <div class="grid">
+      <p class="meta kicker c1-12"><span data-i18n="about.hero.kicker">About Taoity</span><span aria-hidden="true">/</span><span data-i18n="about.hero.example">Example / 示例</span></p>
+      <h1 id="about-title" class="c1-12" data-i18n="about.hero.title">Standing at the crossroads of the humanities and technology.</h1>
+      <div class="c1-6 mt-8">
+        <p class="lead" data-i18n="about.hero.mission">We build software to change the world.</p>
+      </div>
+    </div>
+   </div>
+  </section>
+
+  <!-- 01 MISSION -->
+  <section class="wrap sec" id="mission" aria-labelledby="mission-title">
+    <div class="grid sec-head">
+      <div class="c1-3 sec-label">
+        <p class="sec-num">01</p>
+        <p class="meta" data-i18n="about.mission.label">Mission</p>
+      </div>
+      <h2 id="mission-title" class="sec-title c4-12" data-i18n="about.mission.title">Mission</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm" data-i18n-html="about.mission.body">Taoity is an independent software studio. We build software to change the world, standing at the crossroads of the humanities and technology. Our first product is <a href="product.html">Iron and Emperors</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 CONTACT -->
+  <section class="wrap sec" id="contact" aria-labelledby="contact-title">
+    <div class="grid sec-head">
+      <div class="c1-3 sec-label">
+        <p class="sec-num">02</p>
+        <p class="meta" data-i18n="about.contact.label">Contact</p>
+      </div>
+      <h2 id="contact-title" class="sec-title c4-12" data-i18n="about.contact.title">Contact</h2>
+    </div>
+    <div class="grid contact-card">
+      <dl class="rows c1-12">
+        <div>
+          <dt class="meta" data-i18n="about.contact.emailLabel">Email</dt>
+          <dd><a href="mailto:hello@example.com">hello@example.com</a> <span class="meta" data-i18n="about.contact.example">Example / 示例</span></dd>
+        </div>
+      </dl>
+      <div class="c1-12 contact-cta">
+        <a class="btn btn--primary" href="mailto:hello@example.com"><span data-i18n="about.contact.button">Email the studio</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c1-4">
+      <p class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M25.96 10.25A11.5 11.5 0 1 1 18.98 4.89" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="16" cy="16" r="2.6" fill="#2f7a64"/>
+      </svg>
+        <span class="brand-word">TAOITY</span>
+      </p>
+      <p class="meta mt-8" data-i18n="footer.copyright">© Taoity</p>
+    </div>
+    <nav class="c5-8 foot-nav" aria-label="Footer" data-i18n-aria-label="footer.nav">
+      <p class="meta" data-i18n="footer.site">Site</p>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="product.html" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+    </nav>
+    <div class="c9-12 foot-nav">
+      <p class="meta" data-i18n="footer.contact">Contact · Example / 示例</p>
+      <ul>
+        <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal meta">
+    <span data-i18n="footer.legal">All content except Iron and Emperors is placeholder · Example / 示例</span>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="home.meta.title">Taoity — Standing at the crossroads of the humanities and technology.</title>
+<meta name="description" content="Taoity builds software to change the world. Standing at the crossroads of the humanities and technology, its first product is Iron and Emperors, a turn-based, hex-map operational wargame set in the age of Napoleon." data-i18n="home.meta.description">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%23f6f3ec'/%3E%3Crect%20width='14'%20height='14'%20fill='%231c1b19'/%3E%3Crect%20x='18'%20width='14'%20height='14'%20fill='%231f3a32'/%3E%3Crect%20y='18'%20width='14'%20height='14'%20fill='%231f3a32'/%3E%3Crect%20x='18'%20y='18'%20width='14'%20height='14'%20fill='%231c1b19'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Taoity — home" data-i18n-aria-label="nav.brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M25.96 10.25A11.5 11.5 0 1 1 18.98 4.89" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="16" cy="16" r="2.6" fill="#2f7a64"/>
+      </svg>
+      <span class="brand-word">TAOITY</span>
+    </a>
+    <nav class="nav" aria-label="Primary" data-i18n-aria-label="nav.primary">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+        <li><a href="product.html" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+      <label class="lang"><span class="sr-only" data-i18n="nav.language">Language</span><select id="lang-select" aria-label="Language" data-i18n-aria-label="nav.language">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select></label>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero hero--home" aria-labelledby="hero-title">
+   <div class="wrap hero-inner">
+    <svg class="hero-enso" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+      <defs><filter id="ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/><feGaussianBlur stdDeviation="0.35"/></filter></defs>
+      <g class="enso-ticks" stroke="currentColor" stroke-width="0.5" opacity="0.5"><line x1="100.00" y1="4.00" x2="100.00" y2="11.00"/><line x1="105.02" y1="4.13" x2="104.87" y2="7.13"/><line x1="110.03" y1="4.53" x2="109.72" y2="7.51"/><line x1="115.02" y1="5.18" x2="114.55" y2="8.14"/><line x1="119.96" y1="6.10" x2="119.34" y2="9.03"/><line x1="124.85" y1="7.27" x2="124.07" y2="10.17"/><line x1="129.67" y1="8.70" x2="128.74" y2="11.55"/><line x1="134.40" y1="10.38" x2="133.33" y2="13.18"/><line x1="139.05" y1="12.30" x2="137.83" y2="15.04"/><line x1="143.58" y1="14.46" x2="142.22" y2="17.14"/><line x1="148.00" y1="16.86" x2="144.50" y2="22.92"/><line x1="152.29" y1="19.49" x2="150.65" y2="22.00"/><line x1="156.43" y1="22.33" x2="154.66" y2="24.76"/><line x1="160.41" y1="25.39" x2="158.53" y2="27.73"/><line x1="164.24" y1="28.66" x2="162.23" y2="30.89"/><line x1="167.88" y1="32.12" x2="165.76" y2="34.24"/><line x1="171.34" y1="35.76" x2="169.11" y2="37.77"/><line x1="174.61" y1="39.59" x2="172.27" y2="41.47"/><line x1="177.67" y1="43.57" x2="175.24" y2="45.34"/><line x1="180.51" y1="47.71" x2="178.00" y2="49.35"/><line x1="183.14" y1="52.00" x2="177.08" y2="55.50"/><line x1="185.54" y1="56.42" x2="182.86" y2="57.78"/><line x1="187.70" y1="60.95" x2="184.96" y2="62.17"/><line x1="189.62" y1="65.60" x2="186.82" y2="66.67"/><line x1="191.30" y1="70.33" x2="188.45" y2="71.26"/><line x1="192.73" y1="75.15" x2="189.83" y2="75.93"/><line x1="193.90" y1="80.04" x2="190.97" y2="80.66"/><line x1="194.82" y1="84.98" x2="191.86" y2="85.45"/><line x1="195.47" y1="89.97" x2="192.49" y2="90.28"/><line x1="195.87" y1="94.98" x2="192.87" y2="95.13"/><line x1="196.00" y1="100.00" x2="189.00" y2="100.00"/><line x1="195.87" y1="105.02" x2="192.87" y2="104.87"/><line x1="195.47" y1="110.03" x2="192.49" y2="109.72"/><line x1="194.82" y1="115.02" x2="191.86" y2="114.55"/><line x1="193.90" y1="119.96" x2="190.97" y2="119.34"/><line x1="192.73" y1="124.85" x2="189.83" y2="124.07"/><line x1="191.30" y1="129.67" x2="188.45" y2="128.74"/><line x1="189.62" y1="134.40" x2="186.82" y2="133.33"/><line x1="187.70" y1="139.05" x2="184.96" y2="137.83"/><line x1="185.54" y1="143.58" x2="182.86" y2="142.22"/><line x1="183.14" y1="148.00" x2="177.08" y2="144.50"/><line x1="180.51" y1="152.29" x2="178.00" y2="150.65"/><line x1="177.67" y1="156.43" x2="175.24" y2="154.66"/><line x1="174.61" y1="160.41" x2="172.27" y2="158.53"/><line x1="171.34" y1="164.24" x2="169.11" y2="162.23"/><line x1="167.88" y1="167.88" x2="165.76" y2="165.76"/><line x1="164.24" y1="171.34" x2="162.23" y2="169.11"/><line x1="160.41" y1="174.61" x2="158.53" y2="172.27"/><line x1="156.43" y1="177.67" x2="154.66" y2="175.24"/><line x1="152.29" y1="180.51" x2="150.65" y2="178.00"/><line x1="148.00" y1="183.14" x2="144.50" y2="177.08"/><line x1="143.58" y1="185.54" x2="142.22" y2="182.86"/><line x1="139.05" y1="187.70" x2="137.83" y2="184.96"/><line x1="134.40" y1="189.62" x2="133.33" y2="186.82"/><line x1="129.67" y1="191.30" x2="128.74" y2="188.45"/><line x1="124.85" y1="192.73" x2="124.07" y2="189.83"/><line x1="119.96" y1="193.90" x2="119.34" y2="190.97"/><line x1="115.02" y1="194.82" x2="114.55" y2="191.86"/><line x1="110.03" y1="195.47" x2="109.72" y2="192.49"/><line x1="105.02" y1="195.87" x2="104.87" y2="192.87"/><line x1="100.00" y1="196.00" x2="100.00" y2="189.00"/><line x1="94.98" y1="195.87" x2="95.13" y2="192.87"/><line x1="89.97" y1="195.47" x2="90.28" y2="192.49"/><line x1="84.98" y1="194.82" x2="85.45" y2="191.86"/><line x1="80.04" y1="193.90" x2="80.66" y2="190.97"/><line x1="75.15" y1="192.73" x2="75.93" y2="189.83"/><line x1="70.33" y1="191.30" x2="71.26" y2="188.45"/><line x1="65.60" y1="189.62" x2="66.67" y2="186.82"/><line x1="60.95" y1="187.70" x2="62.17" y2="184.96"/><line x1="56.42" y1="185.54" x2="57.78" y2="182.86"/><line x1="52.00" y1="183.14" x2="55.50" y2="177.08"/><line x1="47.71" y1="180.51" x2="49.35" y2="178.00"/><line x1="43.57" y1="177.67" x2="45.34" y2="175.24"/><line x1="39.59" y1="174.61" x2="41.47" y2="172.27"/><line x1="35.76" y1="171.34" x2="37.77" y2="169.11"/><line x1="32.12" y1="167.88" x2="34.24" y2="165.76"/><line x1="28.66" y1="164.24" x2="30.89" y2="162.23"/><line x1="25.39" y1="160.41" x2="27.73" y2="158.53"/><line x1="22.33" y1="156.43" x2="24.76" y2="154.66"/><line x1="19.49" y1="152.29" x2="22.00" y2="150.65"/><line x1="16.86" y1="148.00" x2="22.92" y2="144.50"/><line x1="14.46" y1="143.58" x2="17.14" y2="142.22"/><line x1="12.30" y1="139.05" x2="15.04" y2="137.83"/><line x1="10.38" y1="134.40" x2="13.18" y2="133.33"/><line x1="8.70" y1="129.67" x2="11.55" y2="128.74"/><line x1="7.27" y1="124.85" x2="10.17" y2="124.07"/><line x1="6.10" y1="119.96" x2="9.03" y2="119.34"/><line x1="5.18" y1="115.02" x2="8.14" y2="114.55"/><line x1="4.53" y1="110.03" x2="7.51" y2="109.72"/><line x1="4.13" y1="105.02" x2="7.13" y2="104.87"/><line x1="4.00" y1="100.00" x2="11.00" y2="100.00"/><line x1="4.13" y1="94.98" x2="7.13" y2="95.13"/><line x1="4.53" y1="89.97" x2="7.51" y2="90.28"/><line x1="5.18" y1="84.98" x2="8.14" y2="85.45"/><line x1="6.10" y1="80.04" x2="9.03" y2="80.66"/><line x1="7.27" y1="75.15" x2="10.17" y2="75.93"/><line x1="8.70" y1="70.33" x2="11.55" y2="71.26"/><line x1="10.38" y1="65.60" x2="13.18" y2="66.67"/><line x1="12.30" y1="60.95" x2="15.04" y2="62.17"/><line x1="14.46" y1="56.42" x2="17.14" y2="57.78"/><line x1="16.86" y1="52.00" x2="22.92" y2="55.50"/><line x1="19.49" y1="47.71" x2="22.00" y2="49.35"/><line x1="22.33" y1="43.57" x2="24.76" y2="45.34"/><line x1="25.39" y1="39.59" x2="27.73" y2="41.47"/><line x1="28.66" y1="35.76" x2="30.89" y2="37.77"/><line x1="32.12" y1="32.12" x2="34.24" y2="34.24"/><line x1="35.76" y1="28.66" x2="37.77" y2="30.89"/><line x1="39.59" y1="25.39" x2="41.47" y2="27.73"/><line x1="43.57" y1="22.33" x2="45.34" y2="24.76"/><line x1="47.71" y1="19.49" x2="49.35" y2="22.00"/><line x1="52.00" y1="16.86" x2="55.50" y2="22.92"/><line x1="56.42" y1="14.46" x2="57.78" y2="17.14"/><line x1="60.95" y1="12.30" x2="62.17" y2="15.04"/><line x1="65.60" y1="10.38" x2="66.67" y2="13.18"/><line x1="70.33" y1="8.70" x2="71.26" y2="11.55"/><line x1="75.15" y1="7.27" x2="75.93" y2="10.17"/><line x1="80.04" y1="6.10" x2="80.66" y2="9.03"/><line x1="84.98" y1="5.18" x2="85.45" y2="8.14"/><line x1="89.97" y1="4.53" x2="90.28" y2="7.51"/><line x1="94.98" y1="4.13" x2="95.13" y2="7.13"/></g>
+      <circle class="enso-orbit" cx="100" cy="100" r="84" fill="none" stroke="currentColor" stroke-width="0.4" stroke-dasharray="1 5" opacity="0.6"/>
+      <path class="enso-brush" d="M159.80 58.13 L162.72 61.68 L165.33 65.49 L167.67 69.49 L169.74 73.66 L171.54 77.98 L173.05 82.42 L174.27 86.96 L175.19 91.60 L175.80 96.29 L176.10 101.03 L176.09 105.80 L175.77 110.56 L175.13 115.30 L174.18 120.00 L172.92 124.63 L171.36 129.18 L169.49 133.63 L167.34 137.94 L164.91 142.12 L162.20 146.12 L159.24 149.94 L156.03 153.57 L152.60 156.98 L148.94 160.15 L145.09 163.09 L141.06 165.76 L136.86 168.17 L132.52 170.31 L128.05 172.16 L123.48 173.72 L118.82 174.98 L114.09 175.94 L109.31 176.59 L104.51 176.95 L99.70 176.99 L94.90 176.74 L90.14 176.18 L85.42 175.33 L80.77 174.19 L76.20 172.76 L71.74 171.05 L67.40 169.06 L63.20 166.82 L59.15 164.32 L55.26 161.58 L51.55 158.61 L48.04 155.42 L44.74 152.02 L41.65 148.42 L38.79 144.65 L36.18 140.71 L33.81 136.62 L31.70 132.40 L29.86 128.06 L28.28 123.61 L26.99 119.08 L25.98 114.48 L25.26 109.82 L24.84 105.14 L24.70 100.44 L24.86 95.74 L25.31 91.06 L26.05 86.43 L27.08 81.85 L28.40 77.35 L30.00 72.94 L31.87 68.65 L34.01 64.48 L36.41 60.47 L39.06 56.62 L41.94 52.95 L45.05 49.47 L48.38 46.21 L51.90 43.17 L55.61 40.37 L59.49 37.83 L63.52 35.55 L67.69 33.56 L71.93 31.75 L76.25 30.14 L80.66 28.81 L85.14 27.76 L89.68 27.00 L94.26 26.54 L98.86 26.37 L103.45 26.49 L108.03 26.91 L112.56 27.61 L117.04 28.60 L121.44 29.87 L120.85 31.79 L116.57 30.55 L112.22 29.58 L107.81 28.90 L103.36 28.49 L98.89 28.37 L94.42 28.53 L89.96 28.98 L85.54 29.72 L81.18 30.74 L76.89 32.03 L72.69 33.60 L68.63 35.50 L64.77 37.76 L61.05 40.23 L57.50 42.92 L54.14 45.82 L50.97 48.91 L48.01 52.20 L45.28 55.65 L42.77 59.27 L40.51 63.02 L38.49 66.90 L36.73 70.88 L35.22 74.96 L33.98 79.11 L33.00 83.32 L32.29 87.57 L31.84 91.85 L31.67 96.13 L31.75 100.40 L32.10 104.64 L32.70 108.85 L33.56 113.00 L34.66 117.07 L36.01 121.07 L37.59 124.96 L39.40 128.75 L41.43 132.41 L43.67 135.93 L46.11 139.31 L48.75 142.53 L51.57 145.59 L54.56 148.46 L57.71 151.16 L61.02 153.65 L64.46 155.95 L68.04 158.03 L71.73 159.90 L75.52 161.54 L79.41 162.96 L83.37 164.14 L87.40 165.08 L91.48 165.78 L95.60 166.24 L99.74 166.44 L103.89 166.40 L108.04 166.10 L112.16 165.55 L116.25 164.76 L120.29 163.71 L124.26 162.41 L128.16 160.87 L131.95 159.10 L135.64 157.08 L139.20 154.84 L142.62 152.38 L145.89 149.71 L148.99 146.83 L151.91 143.76 L154.64 140.51 L157.16 137.09 L159.47 133.51 L161.56 129.79 L163.41 125.93 L165.02 121.97 L166.38 117.90 L167.48 113.74 L168.33 109.52 L168.91 105.25 L169.23 100.94 L169.28 96.61 L169.06 92.28 L168.58 87.96 L167.83 83.67 L166.82 79.43 L165.55 75.24 L164.04 71.13 L162.28 67.10 L160.30 63.16 L158.16 59.28 Z" fill="currentColor" filter="url(#ink)"/>
+      <circle class="enso-core" cx="100" cy="100" r="4" fill="currentColor"/>
+    </svg>
+    <div class="grid">
+      <p class="meta kicker c1-12"><span>Taoity</span></p>
+      <h1 id="hero-title" class="c1-12" data-i18n-html="home.hero.title">Standing at the crossroads<br>of the humanities and technology.</h1>
+      <div class="c1-8 hero-body">
+        <p class="lead-sm" data-i18n="home.hero.mission">We build software to change the world.</p>
+        <div class="cta mt-32">
+          <a class="btn btn--primary" href="#work"><span data-i18n="home.hero.work">Our work</span> <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="about.html" data-i18n="home.hero.about">About Taoity</a>
+        </div>
+      </div>
+    </div>
+   </div>
+  </section>
+
+  <!-- 01 WORK -->
+  <section class="wrap sec" id="work" aria-labelledby="work-title">
+    <div class="grid sec-head">
+      <div class="c1-3 sec-label">
+        <p class="sec-num">01</p>
+        <p class="meta" data-i18n="home.work.label">Work</p>
+      </div>
+      <h2 id="work-title" class="sec-title c4-12" data-i18n="home.work.title">Selected work</h2>
+    </div>
+    <div class="grid">
+      <article class="feature c1-12">
+        <a class="feature-media" href="product.html" aria-label="View the Iron and Emperors product page">
+          <img class="feature-cover" src="assets/cover.jpg" alt="Iron and Emperors cover art" width="988" height="988" loading="lazy">
+        </a>
+        <div class="feature-body">
+          <p class="meta" data-i18n="home.work.meta">Released · Windows · Strategy, Simulation</p>
+          <h3>Iron and Emperors</h3>
+          <p class="lead-sm" data-i18n-html="home.work.tagline"><strong>Gunpowder redraws the borders. Iron crowns the emperors.</strong></p>
+          <p data-i18n="home.work.intro">A turn-based, hex-map operational wargame set in the age of Napoleon.</p>
+          <div class="feature-links">
+            <a class="btn btn--primary" href="https://andyccr.itch.io/ironandemperors" target="_blank" rel="noopener"><span data-i18n="home.work.itch">Get it on itch.io</span> <span aria-hidden="true">→</span></a>
+            <a class="btn btn--outline" href="product.html"><span data-i18n="home.work.view">View product</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 02 PRINCIPLES -->
+  <section class="wrap sec" id="principles" aria-labelledby="principles-title">
+    <div class="grid sec-head">
+      <div class="c1-3 sec-label">
+        <p class="sec-num">02</p>
+        <p class="meta" data-i18n="home.principles.label">Principles</p>
+      </div>
+      <h2 id="principles-title" class="sec-title c4-12" data-i18n="home.principles.title">Principles</h2>
+    </div>
+    <div class="grid">
+      <ol class="principles c4-12">
+        <li>
+          <span class="num">01</span>
+          <div><h3 data-i18n="home.principles.humanities.title">Humanities</h3><p data-i18n="home.principles.humanities.body">Software shaped by history, language and culture.</p></div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div><h3 data-i18n="home.principles.technology.title">Technology</h3><p data-i18n="home.principles.technology.body">Engineering held to a precise standard.</p></div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div><h3 data-i18n="home.principles.change.title">Change</h3><p data-i18n="home.principles.change.body">Small tools, built to change how people see the world.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c1-4">
+      <p class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M25.96 10.25A11.5 11.5 0 1 1 18.98 4.89" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="16" cy="16" r="2.6" fill="#2f7a64"/>
+      </svg>
+        <span class="brand-word">TAOITY</span>
+      </p>
+      <p class="meta mt-8" data-i18n="footer.copyright">© Taoity</p>
+    </div>
+    <nav class="c5-8 foot-nav" aria-label="Footer" data-i18n-aria-label="nav.footer">
+      <p class="meta" data-i18n="footer.site">Site</p>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="product.html" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+    </nav>
+    <div class="c9-12 foot-nav">
+      <p class="meta" data-i18n="footer.contact">Contact · Example / 示例</p>
+      <ul>
+        <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal meta">
+    <span data-i18n="footer.legal">All content except Iron and Emperors is placeholder · Example / 示例</span>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+</body>
+</html>
