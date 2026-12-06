@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="ironlord.meta.title">Iron Lord: Eastern Front — Taoity</title>
+<meta name="description" content="Iron Lord: Eastern Front — a turn-based, hex-based operational wargame covering the Eastern Front of the Second World War, from 1941 to 1945. From Taoity, an independent game studio." data-i18n-content="ironlord.meta.description2">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="assets/favicon.ico?v=16" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=16">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Taoity — home" data-i18n-aria-label="nav.brandHome">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <g class="taiji" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="32" r="26"/><path d="M32 6a13 13 0 0 1 0 26a13 13 0 0 0 0 26"/><circle cx="32" cy="19" r="3.2" fill="currentColor" stroke="none"/><circle cx="32" cy="45" r="3" stroke-width="2.4"/></g>
+      </svg>
+      <span class="brand-word">TAOITY</span>
+    </a>
+    <nav class="nav" aria-label="Primary" data-i18n-aria-label="nav.primary">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="works.html" aria-current="page" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+      <div class="lang"><button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="Language" data-i18n-aria-label="nav.language"><span class="sr-only" data-i18n="nav.language">Language</span><svg class="lang-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13"/><path d="M8 1.5c1.8 2 2.6 4.2 2.6 6.5S9.8 12.5 8 14.5C6.2 12.5 5.4 10.3 5.4 8S6.2 3.5 8 1.5z"/></svg><span class="lang-current" aria-hidden="true">English</span><svg class="lang-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4.5l3 3 3-3"/></svg></button>
+        <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Language" data-i18n-aria-label="nav.language">
+          <li role="option" tabindex="-1" aria-selected="true" data-value="en"><span class="lang-name">English</span><span class="lang-code">EN</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="fr"><span class="lang-name">Français</span><span class="lang-code">FR</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="de"><span class="lang-name">Deutsch</span><span class="lang-code">DE</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="it"><span class="lang-name">Italiano</span><span class="lang-code">IT</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="zh-Hans"><span class="lang-name">简体中文</span><span class="lang-code">简</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="zh-Hant"><span class="lang-name">繁體中文</span><span class="lang-code">繁</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+        </ul>
+        <select id="lang-select" aria-label="Language" data-i18n-aria-label="nav.language">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero hero--product" aria-labelledby="prod-title">
+   <div class="wrap">
+    <nav class="crumbs meta" aria-label="Breadcrumb" data-i18n-aria-label="ironlord.breadcrumb">
+      <a href="index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">/</span><a href="works.html" data-i18n="nav.products">Products</a><span aria-hidden="true">/</span><span data-i18n="footer.ironlord">Iron Lord: Eastern Front</span>
+    </nav>
+    <div class="grid mt-16">
+      <div class="hero-copy">
+        <p class="meta" data-i18n="ironlord.hero.meta">Strategy · Released</p>
+        <h1 id="prod-title">Iron Lord: Eastern Front</h1>
+        <p class="lead mt-24" data-i18n="ironlord.hero.tagline">Steel decides the front. Will decides the war.</p>
+        <p class="lead-sm mt-16" data-i18n="ironlord.hero.intro">A turn-based, hex-based operational wargame covering the Eastern Front of the Second World War, from 1941 to 1945. Take command of the Axis or Soviet forces, from Operation Barbarossa to the Battle of Berlin.</p>
+      </div>
+      <aside class="buy" aria-label="Where to buy" data-i18n-aria-label="product.buy.region">
+        <p class="meta" data-i18n="product.buy.label">Where to buy</p>
+        <a class="btn btn--primary" href="https://andyccr.itch.io/iron-lord-eastern-front" target="_blank" rel="noopener noreferrer" data-i18n-html="product.buy.cta">Get it on itch.io <span aria-hidden="true">↗</span></a>
+        <p class="meta" data-i18n="ironlord.buy.price">$9.99 USD or more</p>
+        <p class="meta" data-i18n="ironlord.buy.bundle">Get this game and 1 more for $14.99 USD</p>
+        <p class="meta" data-i18n="product.buy.platform">Windows · Released</p>
+      </aside>
+    </div>
+    <dl class="facts facts--4">
+      <div>
+        <dt class="meta" data-i18n="product.facts.platform">Platform</dt>
+        <dd data-i18n="product.facts.windows">Windows</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.status">Status</dt>
+        <dd data-i18n="product.facts.released">Released</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.genre">Genre</dt>
+        <dd data-i18n="ironlord.facts.genreValue">Strategy</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.languages">Languages</dt>
+        <dd class="num" data-i18n="ironlord.facts.languagesValue">8</dd>
+      </div>
+    </dl>
+    <p class="meta mt-24" data-i18n="ironlord.hero.tags">Tags — Board Game · Eastern Front · Grand Strategy · Hex Based · Historical · Military · Turn-based · Turn-based Strategy · Wargame · World War II</p>
+   </div>
+  </section>
+
+  <section class="wrap sec" id="screens" aria-labelledby="screens-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">01</p>
+        <p class="meta" data-i18n="product.screens.label">Screenshots</p>
+      </div>
+      <h2 id="screens-title" class="sec-title" data-i18n="product.screens.title">Interface</h2>
+    </div>
+    <div class="grid">
+      <figure class="c1-12 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--auto" src="assets/iron-lord-shot1.jpg" alt="Iron Lord: Eastern Front — game screenshot 1" data-i18n-alt="ironlord.screens.alt1" loading="lazy" decoding="async" width="1388" height="861"></button>
+        <figcaption class="meta caption num" data-i18n="ironlord.screens.fig1">Fig. 01 — Screenshot from Iron Lord: Eastern Front.</figcaption>
+      </figure>
+      <figure class="c1-6 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--auto" src="assets/iron-lord-shot2.jpg" alt="Iron Lord: Eastern Front — game screenshot 2" data-i18n-alt="ironlord.screens.alt2" loading="lazy" decoding="async" width="1399" height="608"></button>
+        <figcaption class="meta caption num" data-i18n="ironlord.screens.fig2">Fig. 02 — Screenshot from Iron Lord: Eastern Front.</figcaption>
+      </figure>
+      <figure class="c7-12 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--auto" src="assets/iron-lord-shot3.jpg" alt="Iron Lord: Eastern Front — game screenshot 3" data-i18n-alt="ironlord.screens.alt3" loading="lazy" decoding="async" width="1600" height="741"></button>
+        <figcaption class="meta caption num" data-i18n="ironlord.screens.fig3">Fig. 03 — Screenshot from Iron Lord: Eastern Front.</figcaption>
+      </figure>
+      <figure class="c1-6 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--auto" src="assets/iron-lord-shot4.jpg" alt="Iron Lord: Eastern Front — game screenshot 4" data-i18n-alt="ironlord.screens.alt4" loading="lazy" decoding="async" width="1600" height="733"></button>
+        <figcaption class="meta caption num" data-i18n="ironlord.screens.fig4">Fig. 04 — Screenshot from Iron Lord: Eastern Front.</figcaption>
+      </figure>
+      <figure class="c7-12 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--auto" src="assets/iron-lord-shot5.jpg" alt="Iron Lord: Eastern Front — game screenshot 5" data-i18n-alt="ironlord.screens.alt5" loading="lazy" decoding="async" width="1600" height="725"></button>
+        <figcaption class="meta caption num" data-i18n="ironlord.screens.fig5">Fig. 05 — Screenshot from Iron Lord: Eastern Front.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="battles" aria-labelledby="battles-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">02</p>
+        <p class="meta" data-i18n="ironlord.battles.label">Historical battles</p>
+      </div>
+      <h2 id="battles-title" class="sec-title" data-i18n="ironlord.battles.title">Historical Battles — 46 Scenarios</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm" data-i18n="ironlord.battles.intro">Fight the major operations of the Eastern Front, from the sweeping offensives of 1941 to the final campaigns of 1945.</p>
+        <p class="mt-16" data-i18n="ironlord.battles.detail">Each scenario includes historical orders of battle, individual maps, starting conditions, objectives, scheduled reinforcements and historical briefings. Compare your performance with the original operation. Larger theatre scenarios cover the northern, central and southern sectors of the front.</p>
+        <dl class="facts facts--battle mt-24">
+          <div>
+            <dt class="meta" data-i18n="ironlord.battles.scenarios">Scenarios</dt>
+            <dd class="num" data-i18n="ironlord.battles.scenariosValue">46</dd>
+          </div>
+          <div>
+            <dt class="meta" data-i18n="ironlord.battles.regional">Regional battles</dt>
+            <dd class="num" data-i18n="ironlord.battles.regionalValue">13</dd>
+          </div>
+          <div>
+            <dt class="meta" data-i18n="ironlord.battles.hexes">Grand campaign</dt>
+            <dd class="num" data-i18n="ironlord.battles.hexesValue">~50,900 hexes</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="c7-12">
+        <div class="year-groups">
+          <div class="year-group">
+            <h3 data-i18n="ironlord.battles.y1941">1941</h3>
+            <p data-i18n="ironlord.battles.y1941.list">Białystok–Minsk, Dubno–Brody, Kiev, Operation Typhoon and the Moscow Counteroffensive.</p>
+          </div>
+          <div class="year-group">
+            <h3 data-i18n="ironlord.battles.y1942">1942</h3>
+            <p data-i18n="ironlord.battles.y1942.list">Second Kharkov, Case Blue, Operation Uranus and Operation Mars.</p>
+          </div>
+          <div class="year-group">
+            <h3 data-i18n="ironlord.battles.y1943">1943</h3>
+            <p data-i18n="ironlord.battles.y1943.list">Manstein's Counteroffensive, Operation Citadel and the Race to the Dnieper.</p>
+          </div>
+          <div class="year-group">
+            <h3 data-i18n="ironlord.battles.y1944">1944</h3>
+            <p data-i18n="ironlord.battles.y1944.list">Korsun, Operation Bagration, Lvov–Sandomierz, Jassy–Kishinev and Budapest.</p>
+          </div>
+          <div class="year-group">
+            <h3 data-i18n="ironlord.battles.y1945">1945</h3>
+            <p data-i18n="ironlord.battles.y1945.list">Spring Awakening, Vistula–Oder and the Battle of Berlin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="regional" aria-labelledby="regional-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">03</p>
+        <p class="meta" data-i18n="ironlord.regional.label">Regional battles</p>
+      </div>
+      <h2 id="regional-title" class="sec-title" data-i18n="ironlord.regional.title">Regional Battles</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="meta" data-i18n="ironlord.regional.meta">13 major battles · 6–8 km per hex · Multi-day turns</p>
+        <p class="lead-sm mt-16" data-i18n="ironlord.regional.intro">Fight for Leningrad, Moscow, Crimea, Stalingrad, Kursk, Korsun and Berlin on dedicated regional maps. Local terrain, roads, river crossings and defensive positions take on greater importance.</p>
+        <p class="mt-16" data-i18n="ironlord.regional.detail">Maps spanning 80–100 hexes across cover Belorussia and Ukraine, Case Blue, Kursk, Operation Bagration and the Vistula–Oder Offensive.</p>
+      </div>
+      <div class="c7-12">
+        <dl class="facts facts--battle">
+          <div>
+            <dt class="meta" data-i18n="ironlord.regional.battles">Major battles</dt>
+            <dd class="num" data-i18n="ironlord.regional.battlesValue">13</dd>
+          </div>
+          <div>
+            <dt class="meta" data-i18n="ironlord.regional.scale">Scale</dt>
+            <dd data-i18n="ironlord.regional.scaleValue">6–8 km per hex</dd>
+          </div>
+          <div>
+            <dt class="meta" data-i18n="ironlord.regional.turns">Turns</dt>
+            <dd data-i18n="ironlord.regional.turnsValue">Multi-day</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="campaign" aria-labelledby="campaign-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">04</p>
+        <p class="meta" data-i18n="ironlord.campaign.label">Grand campaigns</p>
+      </div>
+      <h2 id="campaign-title" class="sec-title" data-i18n="ironlord.campaign.title">Grand Campaigns</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="meta" data-i18n="ironlord.campaign.meta">Approximately 50,900 hexes · 16 km per hex · Weekly turns</p>
+        <p class="lead-sm mt-16" data-i18n="ironlord.campaign.intro">Command the entire Eastern Front on a single map built using real geographical and elevation data, extending from Berlin, Vienna and the Adriatic to the foothills of the Urals, and from Murmansk and Arkhangelsk to Baku.</p>
+        <p class="mt-16" data-i18n="ironlord.campaign.detail">Fight until May 1945 or continue in an unlimited campaign until one side loses its national will or its capital falls.</p>
+        <p class="mt-16" data-i18n="ironlord.campaign.economy">Soviet factories can evacuate eastwards as the front approaches. Industrial production supplies replacements and new formations, while advancing Axis forces must convert Soviet broad-gauge railways to sustain their offensives.</p>
+      </div>
+      <div class="c7-12">
+        <h3 class="block-title" data-i18n="ironlord.campaign.datesLabel">Three Historical Starting Dates</h3>
+        <ul class="line-list">
+          <li data-i18n="ironlord.campaign.date1">22 June 1941 — Operation Barbarossa</li>
+          <li data-i18n="ironlord.campaign.date2">28 June 1942 — Case Blue</li>
+          <li data-i18n="ironlord.campaign.date3">5 July 1943 — Operation Citadel</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="systems" aria-labelledby="systems-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">05</p>
+        <p class="meta" data-i18n="ironlord.systems.label">Game systems</p>
+      </div>
+      <h2 id="systems-title" class="sec-title" data-i18n="ironlord.systems.title">Game Systems</h2>
+    </div>
+    <ol class="feat grid">
+      <li class="reveal">
+        <span class="num">05.1</span>
+        <div><h3 data-i18n="ironlord.systems.logistics.title">Logistics &amp; Supply</h3><p data-i18n="ironlord.systems.logistics.desc">Supply moves through a railway network connecting armies to their supply sources. Rail capacity, gauge conversion and distance from railheads determine operational effectiveness. Isolated formations suffer attrition, declining morale and reduced combat effectiveness; prolonged encirclement may result in surrender.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.2</span>
+        <div><h3 data-i18n="ironlord.systems.formations.title">Military Formations</h3><p data-i18n="ironlord.systems.formations.desc">Division-level formations track manpower, artillery and armoured vehicles across 110 equipment types, from the Panzer II and T-26 to the Tiger II and IS-2. Replacements, equipment upgrades, experience, morale, fatigue and supply shape combat effectiveness.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.3</span>
+        <div><h3 data-i18n="ironlord.systems.command.title">Command &amp; Control</h3><p data-i18n="ironlord.systems.command.desc">Command army groups, Soviet fronts, armies, corps and divisions. Headquarters provide command coverage, commanders influence subordinate formations, and a detailed order of battle reveals the entire chain of command.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.4</span>
+        <div><h3 data-i18n="ironlord.systems.combat.title">Operational Warfare</h3><p data-i18n="ironlord.systems.combat.desc">Conduct hasty or deliberate attacks, establish defensive lines, exploit breakthroughs and encircle enemy formations. Combat accounts for terrain, rivers, fortifications, urban areas, weather and air support. Defeated formations may retreat, rout or surrender, and advancing forces can pursue them. Review combat odds and contributing factors before committing an attack.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.5</span>
+        <div><h3 data-i18n="ironlord.systems.weather.title">Weather &amp; Seasons</h3><p data-i18n="ironlord.systems.weather.desc">Clear weather, mud, snow and blizzards reshape movement and combat. Mud slows motorised formations, while frozen marshes open otherwise difficult routes. First-winter effects are configurable.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.6</span>
+        <div><h3 data-i18n="ironlord.systems.ai.title">Computer Opponent</h3><p data-i18n="ironlord.systems.ai.desc">Both sides use the same underlying decision-making system under their respective military and logistical conditions. The computer opponent reinforces threatened sectors, transfers reserves by rail, attempts to escape encirclements and exploits weaknesses. Four difficulty levels, strategic preferences and aggression settings are available.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">05.7</span>
+        <div><h3 data-i18n="ironlord.systems.balance.title">Customisable Forces &amp; Balance</h3><p data-i18n="ironlord.systems.balance.desc">Choose historical, balanced or more demanding presets, or adjust each side independently: manpower, experience and morale; industrial production and replacements; air power and railway capacity; combat effectiveness and national will. Recreate historical conditions or explore alternative military and economic circumstances.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap sec" id="modes" aria-labelledby="modes-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">06</p>
+        <p class="meta" data-i18n="ironlord.modes.label">Game modes &amp; presentation</p>
+      </div>
+      <h2 id="modes-title" class="sec-title" data-i18n="ironlord.modes.title">Game Modes &amp; Presentation</h2>
+    </div>
+    <div class="mode-grid">
+      <div class="mode-card reveal">
+        <h3 data-i18n="ironlord.modes.modes.title">Three Game Modes</h3>
+        <p data-i18n="ironlord.modes.modes.desc">Single-player as the Axis or Soviet Union; local two-player hot-seat; computer versus computer.</p>
+      </div>
+      <div class="mode-card reveal">
+        <h3 data-i18n="ironlord.modes.maps.title">15 Map Styles</h3>
+        <p data-i18n="ironlord.modes.maps.desc">Choose historical cartography, atlas relief, military staff maps, classic board wargame maps, winter landscapes, night maps and satellite-inspired terrain. Closer zoom levels reveal fields, forests, hedgerows, marshes and settlements.</p>
+      </div>
+      <div class="mode-card reveal">
+        <h3 data-i18n="ironlord.modes.counters.title">8 Counter Styles</h3>
+        <p data-i18n="ironlord.modes.counters.desc">Choose printed cardboard counters, vintage staff symbols, classic NATO counters, equipment silhouettes, national insignia, traditional board game counters, minimal markers and tactical displays. All map and counter graphics are rendered by the game itself.</p>
+      </div>
+      <div class="mode-card reveal">
+        <h3 data-i18n="ironlord.modes.languages.title">8 Supported Languages</h3>
+        <p data-i18n="ironlord.modes.languages.desc">English · Français · Deutsch · Italiano · Español · 简体中文 · 繁體中文 · Русский</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="release" aria-labelledby="release-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">07</p>
+        <p class="meta" data-i18n="ironlord.release.label">Current release &amp; roadmap</p>
+      </div>
+      <h2 id="release-title" class="sec-title" data-i18n="ironlord.release.title">Current Release</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p data-i18n="ironlord.release.body">Windows — Available now. Single-player and local hot-seat are supported. Sound effects and music are not yet available.</p>
+      </div>
+      <div class="c7-12">
+        <h3 class="block-title" data-i18n="ironlord.release.roadmapTitle">Development Roadmap</h3>
+        <p data-i18n="ironlord.release.roadmapIntro">Iron Lord: Eastern Front is in active development, with ongoing improvements to gameplay, historical content and platform support.</p>
+        <ol class="line-list roadmap mt-16">
+          <li><span class="num">01</span><span data-i18n="ironlord.release.roadmap1">Steam Release — Planned. All existing itch.io purchasers will receive a Steam key at no additional cost. There will be no need to purchase the game again.</span></li>
+          <li><span class="num">02</span><span data-i18n="ironlord.release.roadmap2">macOS Support — The highest priority for platform expansion.</span></li>
+          <li><span class="num">03</span><span data-i18n="ironlord.release.roadmap3">Linux Support — Planned for a future release.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec closing" aria-labelledby="closing-title">
+    <h2 id="closing-title" class="closing-title" data-i18n="ironlord.closing.title">Battles are won by divisions. Wars are won by supply, nerve and will.</h2>
+    <a class="btn btn--primary mt-32" href="https://andyccr.itch.io/iron-lord-eastern-front" target="_blank" rel="noopener noreferrer" data-i18n-html="product.closing.cta">Get it on itch.io <span aria-hidden="true">↗</span></a>
+    <p class="meta mt-48" data-i18n="ironlord.credits">Made by Andy, an independent developer focused on historical wargames and simulation. Published by Taoity.</p>
+    <p class="meta mt-8" data-i18n-html="ironlord.support">For support, feedback or player enquiries: <a href="mailto:taoity@icloud.com">taoity@icloud.com</a></p>
+  </section>
+
+</main>
+
+<dialog class="lightbox" id="lightbox" data-i18n-aria-label="product.screens.label" aria-label="Screenshots">
+  <div class="lightbox-frame">
+    <form method="dialog">
+      <button class="lb-close" aria-label="Close" data-i18n-aria-label="lightbox.close"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 4l10 10M14 4L4 14"/></svg></button>
+    </form>
+    <img id="lightbox-img" src="" alt="" width="1920" height="1080">
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous" title="Previous" data-i18n-aria-label="lightbox.prev" data-i18n-title="lightbox.prev"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.5 3.5L6 9l5.5 5.5"/></svg></button>
+    <button type="button" class="lb-nav lb-next" aria-label="Next" title="Next" data-i18n-aria-label="lightbox.next" data-i18n-title="lightbox.next"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 3.5L12 9l-5.5 5.5"/></svg></button>
+  </div>
+</dialog>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c1-4">
+      <p class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <g class="taiji" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="32" r="26"/><path d="M32 6a13 13 0 0 1 0 26a13 13 0 0 0 0 26"/><circle cx="32" cy="19" r="3.2" fill="currentColor" stroke="none"/><circle cx="32" cy="45" r="3" stroke-width="2.4"/></g>
+      </svg>
+        <span class="brand-word">TAOITY</span>
+      </p>
+    </div>
+    <nav class="c5-8 foot-nav" aria-label="Footer" data-i18n-aria-label="footer.navLabel">
+      <p class="meta" data-i18n="footer.site">Site</p>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="works.html" aria-current="page" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+      <p class="meta mt-24" data-i18n="footer.games">Games</p>
+      <ul>
+        <li><a href="iron-lord.html" data-i18n="footer.ironlord">Iron Lord: Eastern Front</a></li>
+        <li><a href="product.html" data-i18n="footer.ironemp">Iron and Emperors</a></li>
+      </ul>
+    </nav>
+    <div class="c9-12 foot-nav">
+      <p class="meta" data-i18n="footer.contact">Contact</p>
+      <ul>
+        <li><a href="mailto:taoity@icloud.com">taoity@icloud.com</a></li>
+        <li><a href="https://andyccr.itch.io/" target="_blank" rel="noopener" data-i18n="footer.itch">itch.io profile</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal meta" hidden>
+    <span data-i18n="footer.legal" hidden></span>
+  </div>
+  <div class="wrap foot-base meta">
+    <p data-i18n="footer.tagline2">© Taoity · Independent game studio</p>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="lang-menu.js" defer></script>
+<script>
+(function(){var h=document.querySelector('.site-head');if(!h)return;function u(){h.classList.toggle('is-scrolled',window.scrollY>8)}u();window.addEventListener('scroll',u,{passive:true});})();
+(function(){
+  var dlg=document.getElementById('lightbox'),img=document.getElementById('lightbox-img');
+  if(!dlg||!img||typeof dlg.showModal!=='function')return;
+  var btns=[].slice.call(document.querySelectorAll('.img-btn'));
+  var prev=dlg.querySelector('.lb-prev'),next=dlg.querySelector('.lb-next');
+  var idx=0;
+  function show(i){
+    if(!btns.length)return;
+    idx=(i+btns.length)%btns.length;
+    var s=btns[idx].querySelector('img');if(!s)return;
+    img.src=s.currentSrc||s.src;img.alt=s.alt;
+    img.width=s.naturalWidth||s.width;img.height=s.naturalHeight||s.height;
+  }
+  btns.forEach(function(btn,i){
+    btn.addEventListener('click',function(){show(i);dlg.showModal();});
+  });
+  prev.addEventListener('click',function(){show(idx-1);});
+  next.addEventListener('click',function(){show(idx+1);});
+  document.addEventListener('keydown',function(e){
+    if(!dlg.open)return;
+    if(e.key==='ArrowLeft'){e.preventDefault();show(idx-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();show(idx+1);}
+  });
+  var x0=null,y0=null;
+  dlg.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+  dlg.addEventListener('touchend',function(e){
+    if(x0===null)return;
+    var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2)show(idx+(dx<0?1:-1));
+  },{passive:true});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('close',function(){img.removeAttribute('src');});
+})();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!els.length)return;
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('is-in')});return;}
+  document.documentElement.classList.add('js');
+  var n=new Map();
+  els.forEach(function(e){var p=e.parentNode,k=n.get(p)||0;n.set(p,k+1);e.style.setProperty('--rd',(k*60)+'ms');});
+  var io=new IntersectionObserver(function(list){list.forEach(function(en){if(!en.isIntersecting)return;var t=en.target;t.classList.add('is-in');io.unobserve(t);setTimeout(function(){t.style.removeProperty('--rd')},1200);});},{rootMargin:'0px 0px -6% 0px',threshold:0.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
