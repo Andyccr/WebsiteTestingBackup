@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="product.meta.title">Iron and Emperors — Taoity</title>
+<meta name="description" content="Iron and Emperors — a turn-based, hex-map operational wargame set in the age of Napoleon. Command the armies of France or the Coalition, from Valmy in 1792 to Waterloo in 1815." data-i18n-content="product.meta.description">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="assets/favicon.ico?v=16" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=16">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Taoity — home" data-i18n-aria-label="nav.brandHome">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <g class="taiji" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="32" r="26"/><path d="M32 6a13 13 0 0 1 0 26a13 13 0 0 0 0 26"/><circle cx="32" cy="19" r="3.2" fill="currentColor" stroke="none"/><circle cx="32" cy="45" r="3" stroke-width="2.4"/></g>
+      </svg>
+      <span class="brand-word">TAOITY</span>
+    </a>
+    <nav class="nav" aria-label="Primary" data-i18n-aria-label="nav.primary">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="works.html" aria-current="page" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+      <div class="lang"><button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="Language" data-i18n-aria-label="nav.language"><span class="sr-only" data-i18n="nav.language">Language</span><svg class="lang-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13"/><path d="M8 1.5c1.8 2 2.6 4.2 2.6 6.5S9.8 12.5 8 14.5C6.2 12.5 5.4 10.3 5.4 8S6.2 3.5 8 1.5z"/></svg><span class="lang-current" aria-hidden="true">English</span><svg class="lang-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4.5l3 3 3-3"/></svg></button>
+        <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Language" data-i18n-aria-label="nav.language">
+          <li role="option" tabindex="-1" aria-selected="true" data-value="en"><span class="lang-name">English</span><span class="lang-code">EN</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="fr"><span class="lang-name">Français</span><span class="lang-code">FR</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="de"><span class="lang-name">Deutsch</span><span class="lang-code">DE</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="it"><span class="lang-name">Italiano</span><span class="lang-code">IT</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="zh-Hans"><span class="lang-name">简体中文</span><span class="lang-code">简</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+          <li role="option" tabindex="-1" aria-selected="false" data-value="zh-Hant"><span class="lang-name">繁體中文</span><span class="lang-code">繁</span><svg class="lang-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></li>
+        </ul>
+        <select id="lang-select" aria-label="Language" data-i18n-aria-label="nav.language">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero hero--product" aria-labelledby="prod-title">
+   <div class="wrap">
+    <nav class="crumbs meta" aria-label="Breadcrumb" data-i18n-aria-label="product.breadcrumb">
+      <a href="index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">/</span><a href="works.html" data-i18n="nav.products">Products</a><span aria-hidden="true">/</span><span data-i18n="footer.ironemp">Iron and Emperors</span>
+    </nav>
+    <div class="grid mt-16">
+      <div class="hero-copy">
+        <p class="meta" data-i18n="product.hero.meta">Strategy · Simulation · Released</p>
+        <h1 id="prod-title">Iron and Emperors</h1>
+        <p class="lead mt-24" data-i18n="product.hero.tagline">Gunpowder redraws the borders. Iron crowns the emperors.</p>
+        <p class="lead-sm mt-16" data-i18n="product.hero.intro">A turn-based, hex-map operational wargame set in the age of Napoleon. Command the armies of France or the Coalition, from Valmy in 1792 to Waterloo in 1815 — then look beyond the battlefield and contend for the mastery of Europe.</p>
+        <p class="meta mt-24" data-i18n-html="product.hero.devlog"><a href="https://andyccr.itch.io/ironandemperors/devlog" target="_blank" rel="noopener noreferrer">Development log on itch.io <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <aside class="buy" aria-label="Where to buy" data-i18n-aria-label="product.buy.region">
+        <p class="meta" data-i18n="product.buy.label">Where to buy</p>
+        <a class="btn btn--primary" href="https://andyccr.itch.io/ironandemperors" target="_blank" rel="noopener noreferrer" data-i18n-html="product.buy.cta">Get it on itch.io <span aria-hidden="true">↗</span></a>
+        <p class="meta" data-i18n="product.buy.price">$9.99 USD or more</p>
+        <p class="meta" data-i18n="product.buy.bundle">Get this game and 1 more for $14.99 USD</p>
+        <p class="meta" data-i18n="product.buy.platform">Windows · Released</p>
+      </aside>
+    </div>
+    <dl class="facts facts--4">
+      <div>
+        <dt class="meta" data-i18n="product.facts.platform">Platform</dt>
+        <dd data-i18n="product.facts.windows">Windows</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.status">Status</dt>
+        <dd data-i18n="product.facts.released">Released</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.genre">Genre</dt>
+        <dd data-i18n="product.facts.genreValue">Strategy, Simulation</dd>
+      </div>
+      <div>
+        <dt class="meta" data-i18n="product.facts.languages">Languages</dt>
+        <dd class="num" data-i18n="product.facts.languagesValue8">8</dd>
+      </div>
+    </dl>
+    <p class="meta mt-24" data-i18n="product.hero.tags2">Tags — Board Game · Grand Strategy · Hex Based · Historical · Military · Napoleonic · Tactical · Wargame</p>
+   </div>
+  </section>
+
+  <section class="wrap sec" id="screens" aria-labelledby="screens-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">01</p>
+        <p class="meta" data-i18n="product.screens.label">Screenshots</p>
+      </div>
+      <h2 id="screens-title" class="sec-title" data-i18n="product.screens.title">Interface</h2>
+    </div>
+    <div class="grid">
+      <figure class="c1-12 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot" src="assets/shot1.jpg" alt="Iron and Emperors — game screenshot 1" data-i18n-alt="product.screens.alt1" data-i18n-alt="product.screens.alt1" loading="lazy" decoding="async" width="1920" height="1080"></button>
+        <figcaption class="meta caption num" data-i18n="product.screens.fig1">Fig. 01 — Screenshot from Iron and Emperors.</figcaption>
+      </figure>
+      <figure class="c1-4 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--4x3" src="assets/shot2.jpg" alt="Iron and Emperors — game screenshot 2" data-i18n-alt="product.screens.alt2" data-i18n-alt="product.screens.alt2" loading="lazy" decoding="async" width="1280" height="960"></button>
+        <figcaption class="meta caption num" data-i18n="product.screens.fig2">Fig. 02 — Screenshot from Iron and Emperors.</figcaption>
+      </figure>
+      <figure class="c5-8 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--4x3" src="assets/shot3.jpg" alt="Iron and Emperors — game screenshot 3" data-i18n-alt="product.screens.alt3" data-i18n-alt="product.screens.alt3" loading="lazy" decoding="async" width="1280" height="960"></button>
+        <figcaption class="meta caption num" data-i18n="product.screens.fig3">Fig. 03 — Screenshot from Iron and Emperors.</figcaption>
+      </figure>
+      <figure class="c9-12 shot-fig reveal">
+        <button type="button" class="img-btn"><img class="shot shot--4x3" src="assets/shot4.jpg" alt="Iron and Emperors — game screenshot 4" data-i18n-alt="product.screens.alt4" data-i18n-alt="product.screens.alt4" loading="lazy" decoding="async" width="1280" height="960"></button>
+        <figcaption class="meta caption num" data-i18n="product.screens.fig4">Fig. 04 — Screenshot from Iron and Emperors.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="battles" aria-labelledby="battles-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">02</p>
+        <p class="meta" data-i18n="product.battles.label">Historical battles</p>
+      </div>
+      <h2 id="battles-title" class="sec-title" data-i18n="product.battles.title">Historical battles</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm" data-i18n="product.battles.intro">54 scenarios span the age of Napoleon, including Austerlitz, Jena, Borodino, Leipzig, Waterloo, Fleurus, Castiglione, Maida, Vimeiro, Raab, Krasnoi and Laon.</p>
+        <p class="mt-16" data-i18n="product.battles.detail">Historical orders of battle, individually rated commanders, reinforcement schedules, weather, night turns, historical briefings and sources.</p>
+      </div>
+      <div class="c7-12">
+        <p class="meta" data-i18n="product.battles.selected">Selected scenarios</p>
+        <ul class="names mt-8">
+          <li>Austerlitz</li>
+          <li>Jena</li>
+          <li>Borodino</li>
+          <li>Leipzig</li>
+          <li>Waterloo</li>
+          <li>Fleurus</li>
+          <li>Castiglione</li>
+          <li>Maida</li>
+          <li>Vimeiro</li>
+          <li>Raab</li>
+          <li>Krasnoi</li>
+          <li>Laon</li>
+        </ul>
+        <dl class="facts facts--battle">
+          <div class="reveal">
+            <dt class="meta" data-i18n="product.battles.scenarios">Scenarios</dt>
+            <dd class="num" data-i18n="product.battles.scenariosValue">54</dd>
+          </div>
+          <div class="reveal">
+            <dt class="meta" data-i18n="product.battles.campaigns">Grand campaigns</dt>
+            <dd class="num" data-i18n="product.battles.campaignsValue">5</dd>
+          </div>
+          <div class="reveal">
+            <dt class="meta" data-i18n="product.battles.maps">Theatre maps</dt>
+            <dd class="num" data-i18n="product.battles.mapsValue">up to 7,600 hexes</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="europe" aria-labelledby="europe-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">03</p>
+        <p class="meta" data-i18n="product.europe.label">Conquest campaign</p>
+      </div>
+      <h2 id="europe-title" class="sec-title" data-i18n="product.europe.title">Europe at War</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <p class="lead-sm" data-i18n="product.europe.intro">A conquest campaign on an 80,000-hex map of Europe and the Mediterranean. Eight starting eras span 1787 to 1870.</p>
+      </div>
+      <div class="c7-12">
+        <ul class="line-list">
+          <li data-i18n="product.europe.item1">80,000-hex map of Europe and the Mediterranean</li>
+          <li data-i18n="product.europe.item2">8 starting eras, 1787–1870</li>
+          <li data-i18n="product.europe.item3b">Govern cities, manage economies, advance research, command fleets, launch naval landings and forge alliances. Resolve individual engagements on generated battlefields.</li>
+          <li data-i18n="product.europe.item4">Hegemony Mode</li>
+          <li data-i18n="product.europe.hegemony">Every great power pursues its own destiny. Alliances rise and fracture, loyalties shift, and yesterday's enemies unite against tomorrow's hegemon.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="features" aria-labelledby="feat-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">04</p>
+        <p class="meta" data-i18n="product.features.label">Key features</p>
+      </div>
+      <h2 id="feat-title" class="sec-title" data-i18n="product.features.title">Key features</h2>
+    </div>
+    <ol class="feat grid">
+      <li class="reveal">
+        <span class="num">04.1</span>
+        <div><h3 data-i18n="product.features.logistics.title">Logistics &amp; Attrition</h3><p data-i18n="product.features.logistics.desc2">Depots, supply trains, foraging and scorched earth. Without provisions, even the greatest army withers.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.2</span>
+        <div><h3 data-i18n="product.features.command.title">Command &amp; Control</h3><p data-i18n="product.features.command.desc2">Army, corps, division and brigade hierarchies. Leadership shapes initiative, command radius and coordination.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.3</span>
+        <div><h3 data-i18n="product.features.combat.title">Detailed Combat</h3><p data-i18n="product.features.combat.desc2">Terrain, rivers, bridges, fords, slopes, artillery, reserves, retreat, rout, pursuit and surrender. Every combat modifier is visible.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.4</span>
+        <div><h3 data-i18n="product.features.engine.title">Command Engine</h3><p data-i18n="product.features.engine.desc2">Three difficulty levels, featuring envelopments, supply-line raids and multi-turn operations.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.5</span>
+        <div><h3 data-i18n="product.features.flexible.title">Flexible Play</h3><p data-i18n="product.features.flexible.desc2">Single-player, local hot-seat and AI-versus-AI observation.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.6</span>
+        <div><h3 data-i18n="product.features.editor.title">Scenario Editor</h3><p data-i18n="product.features.editor.desc2">Shape landscapes, deploy armies, assign commanders and define victory conditions.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.7</span>
+        <div><h3 data-i18n="product.features.quick.title">Quick Battles</h3><p data-i18n="product.features.quick.desc2">Procedurally generated battlefields across six distinct landscapes.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.8</span>
+        <div><h3 data-i18n="product.features.maps.title2">Eleven Map Styles</h3><p data-i18n="product.features.maps.desc2">From painted relief to the austere elegance of a Kriegsspiel table. All graphics are rendered by the game itself.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">04.9</span>
+        <div><h3 data-i18n="product.features.languages.title">Languages</h3><p data-i18n="product.features.languages.desc8">English · Français · Deutsch · Italiano · Español · 简体中文 · 繁體中文 · Русский</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap sec" id="notes" aria-labelledby="notes-title">
+    <div class="sec-head reveal">
+      <div class="sec-label">
+        <p class="sec-num">05</p>
+        <p class="meta" data-i18n="product.notes.label">Notes &amp; roadmap</p>
+      </div>
+      <h2 id="notes-title" class="sec-title" data-i18n="product.notes.title">Good to know</h2>
+    </div>
+    <div class="grid">
+      <div class="c1-6">
+        <h3 class="block-title" data-i18n="product.notes.goodTitle">Good to know</h3>
+        <ul class="line-list">
+          <li data-i18n="product.notes.item1">Currently available on Windows.</li>
+          <li data-i18n="product.notes.item2">Single-player and local hot-seat; online multiplayer is planned.</li>
+          <li data-i18n="product.notes.item3">No sound or music at this time.</li>
+          <li data-i18n="product.notes.item4">No generative AI was used.</li>
+          <li data-i18n="product.notes.item5">Historical orders of battle and terrain draw on published sources, with necessary simplifications documented in the scenario design notes.</li>
+        </ul>
+      </div>
+      <div class="c7-12">
+        <h3 class="block-title" data-i18n="product.notes.roadmapTitle">Roadmap</h3>
+        <ol class="line-list roadmap">
+          <li><span class="num">01</span><span data-i18n-html="product.notes.roadmap1b">macOS support — the highest priority for platform expansion.</span></li>
+          <li><span class="num">02</span><span data-i18n="product.notes.roadmap2b">Linux support — planned for a future release.</span></li>
+          <li><span class="num">03</span><span data-i18n="product.notes.roadmap3b">Online multiplayer — command armies against other players across the world.</span></li>
+          <li><span class="num">04</span><span data-i18n="product.notes.roadmap4b">Continued development — gameplay refinements, historical content and system improvements.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec closing" aria-labelledby="closing-title">
+    <h2 id="closing-title" class="closing-title" data-i18n="product.closing.title">Battles are won by armies. Empires are won by judgment.</h2>
+    <a class="btn btn--primary mt-32" href="https://andyccr.itch.io/ironandemperors" target="_blank" rel="noopener noreferrer" data-i18n-html="product.closing.cta">Get it on itch.io <span aria-hidden="true">↗</span></a>
+  </section>
+
+</main>
+
+<dialog class="lightbox" id="lightbox" data-i18n-aria-label="product.screens.label" aria-label="Screenshots">
+  <div class="lightbox-frame">
+    <form method="dialog">
+      <button class="lb-close" aria-label="Close" data-i18n-aria-label="lightbox.close"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 4l10 10M14 4L4 14"/></svg></button>
+    </form>
+    <img id="lightbox-img" src="" alt="" width="794" height="555">
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous" title="Previous" data-i18n-aria-label="lightbox.prev" data-i18n-title="lightbox.prev"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.5 3.5L6 9l5.5 5.5"/></svg></button>
+    <button type="button" class="lb-nav lb-next" aria-label="Next" title="Next" data-i18n-aria-label="lightbox.next" data-i18n-title="lightbox.next"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 3.5L12 9l-5.5 5.5"/></svg></button>
+  </div>
+</dialog>
+
+<footer class="site-foot">
+  <div class="wrap grid">
+    <div class="c1-4">
+      <p class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <g class="taiji" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="32" r="26"/><path d="M32 6a13 13 0 0 1 0 26a13 13 0 0 0 0 26"/><circle cx="32" cy="19" r="3.2" fill="currentColor" stroke="none"/><circle cx="32" cy="45" r="3" stroke-width="2.4"/></g>
+      </svg>
+        <span class="brand-word">TAOITY</span>
+      </p>
+    </div>
+    <nav class="c5-8 foot-nav" aria-label="Footer" data-i18n-aria-label="footer.navLabel">
+      <p class="meta" data-i18n="footer.site">Site</p>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="works.html" aria-current="page" data-i18n="nav.products">Products</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+      </ul>
+      <p class="meta mt-24" data-i18n="footer.games">Games</p>
+      <ul>
+        <li><a href="iron-lord.html" data-i18n="footer.ironlord">Iron Lord: Eastern Front</a></li>
+        <li><a href="product.html" data-i18n="footer.ironemp">Iron and Emperors</a></li>
+      </ul>
+    </nav>
+    <div class="c9-12 foot-nav">
+      <p class="meta" data-i18n="footer.contact">Contact</p>
+      <ul>
+        <li><a href="mailto:taoity@icloud.com">taoity@icloud.com</a></li>
+        <li><a href="https://andyccr.itch.io/" target="_blank" rel="noopener" data-i18n="footer.itch">itch.io profile</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal meta" hidden>
+    <span data-i18n="footer.legal" hidden></span>
+  </div>
+  <div class="wrap foot-base meta">
+    <p data-i18n="footer.tagline">© Taoity · Independent software studio</p>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="lang-menu.js" defer></script>
+<script>
+(function(){var h=document.querySelector('.site-head');if(!h)return;function u(){h.classList.toggle('is-scrolled',window.scrollY>8)}u();window.addEventListener('scroll',u,{passive:true});})();
+(function(){
+  var dlg=document.getElementById('lightbox'),img=document.getElementById('lightbox-img');
+  if(!dlg||!img||typeof dlg.showModal!=='function')return;
+  var btns=[].slice.call(document.querySelectorAll('.img-btn'));
+  var prev=dlg.querySelector('.lb-prev'),next=dlg.querySelector('.lb-next');
+  var idx=0;
+  function show(i){
+    if(!btns.length)return;
+    idx=(i+btns.length)%btns.length;
+    var s=btns[idx].querySelector('img');if(!s)return;
+    img.src=s.currentSrc||s.src;img.alt=s.alt;
+    img.width=s.naturalWidth||s.width;img.height=s.naturalHeight||s.height;
+  }
+  btns.forEach(function(btn,i){
+    btn.addEventListener('click',function(){show(i);dlg.showModal();});
+  });
+  prev.addEventListener('click',function(){show(idx-1);});
+  next.addEventListener('click',function(){show(idx+1);});
+  document.addEventListener('keydown',function(e){
+    if(!dlg.open)return;
+    if(e.key==='ArrowLeft'){e.preventDefault();show(idx-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();show(idx+1);}
+  });
+  var x0=null,y0=null;
+  dlg.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+  dlg.addEventListener('touchend',function(e){
+    if(x0===null)return;
+    var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2)show(idx+(dx<0?1:-1));
+  },{passive:true});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('close',function(){img.removeAttribute('src');});
+})();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!els.length)return;
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('is-in')});return;}
+  document.documentElement.classList.add('js');
+  var n=new Map();
+  els.forEach(function(e){var p=e.parentNode,k=n.get(p)||0;n.set(p,k+1);e.style.setProperty('--rd',(k*60)+'ms');});
+  var io=new IntersectionObserver(function(list){list.forEach(function(en){if(!en.isIntersecting)return;var t=en.target;t.classList.add('is-in');io.unobserve(t);setTimeout(function(){t.style.removeProperty('--rd')},1200);});},{rootMargin:'0px 0px -6% 0px',threshold:0.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
